@@ -35,6 +35,8 @@ def collect(cfg: dict, seen_urls: set[str]) -> list:
         "jobicy": lambda: remote_boards.jobicy(all_industries=online),
         "remotive": lambda: remote_boards.remotive(all_categories=online),
         "arbeitnow": remote_boards.arbeitnow,
+        "weworkremotely": remote_boards.weworkremotely,
+        "workingnomads": remote_boards.workingnomads,
         "hn_whoishiring": hn.hn_whoishiring,
         "posao_hr": croatia.posao_hr,
         "mojposao": lambda: croatia.mojposao(

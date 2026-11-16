@@ -7,12 +7,15 @@ Full stack developer (najviši prioritet), backend developer, frontend developer
 Junior do mid razina. Senior oglasi su u redu samo ako traže ~2–4 godine iskustva.
 
 ## Ostali online poslovi (drugi trag)
-Kandidatu trenutno treba bilo kakav legitiman posao od kuće, ne samo developerski. Jedino ne želi telefonsko anketiranje.
+Kandidatu trenutno treba bilo kakav legitiman posao od kuće, ne samo developerski, uključujući početničke i uloge koje traže samo opće informatičko znanje. Jedino ne želi telefonsko anketiranje.
 Realne ne-developerske uloge prema iskustvu:
 - grafički dizajn (od 2018, obiteljski studio): Figma, Photoshop, Illustrator, Canva
 - montaža videa (CapCut, iskustvo s wedding foto/video poslom)
 - SEO i administracija web shopa (dodavanje proizvoda, product SEO), web stranice
 - sadržaj i društvene mreže, korisnička podrška i administracija na engleskom ili hrvatskom
+- tehnička i IT podrška, helpdesk, unos i obrada podataka, testiranje aplikacija
+- AI training / evaluacija AI odgovora, posebno kodiranja (zna programirati, pa je to jak match)
+- data engineering (paralelno uči i traži taj smjer): Python, SQL, PostgreSQL
 Nema licence ni iskustva za medicinske, pravne ili računovodstvene poslove.
 
 ## Lokacija
