@@ -1,1 +1,43 @@
-{}
+{
+ "6e4ee1fd7b90ea5e": {
+  "title": "Full-Stack AI Engineer",
+  "company": "Pavago",
+  "url": "https://himalayas.app/companies/pavago/jobs/full-stack-ai-engineer?utm_source=api",
+  "source": "Himalayas",
+  "track": "dev",
+  "tier": "remote_eligible",
+  "score": 95,
+  "found": "2026-11-16",
+  "notified": true,
+  "status": "novo",
+  "history": [],
+  "msg_id": 8,
+  "msg_text": "<b>95</b> · <a href=\"https://himalayas.app/companies/pavago/jobs/full-stack-ai-engineer?utm_source=api\">Full-Stack AI Engineer</a>\nPavago · 🌍 Remote · Himalayas\n<i>Remote (Afghanistan, Albania, Algeria, Andorra, Angola, Anguilla, Antarctica, Antigua and </i>\n→ Preklapanje stacka: react, next, typescript, javascript, python, fastapi (bez LLM-a)"
+ },
+ "c3e7263e2f0543cc": {
+  "title": "Senior Systems Administrator",
+  "company": "Consensys",
+  "url": "https://jobicy.com/jobs/162679-senior-systems-administrator-2",
+  "source": "Jobicy",
+  "track": "online",
+  "tier": "remote_eligible",
+  "score": 30,
+  "found": "2026-11-16",
+  "notified": false,
+  "status": "novo",
+  "history": []
+ },
+ "67c7f931889ab563": {
+  "title": "Risk & Controls Manager",
+  "company": "Consensys",
+  "url": "https://jobicy.com/jobs/162669-risk-controls-manager",
+  "source": "Jobicy",
+  "track": "online",
+  "tier": "remote_eligible",
+  "score": 30,
+  "found": "2026-11-16",
+  "notified": false,
+  "status": "novo",
+  "history": []
+ }
+}
