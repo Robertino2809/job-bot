@@ -1,0 +1,102 @@
+# Job Agent – postavke
+# Sve što želiš mijenjati (uloge, lokacije, isključenja) mijenjaš ovdje, ne u kodu.
+
+# Naslovi oglasa moraju sadržavati barem jedan od ovih izraza (regex, case-insensitive).
+role_patterns:
+  - "full[\\s-]?stack"
+  - "front[\\s-]?end"
+  - "back[\\s-]?end"
+  - "web\\s+(developer|programer|engineer)"
+  - "software\\s+(developer|engineer)"
+  - "react"
+  - "next\\.?js"
+  - "python\\s+(developer|engineer|programer)"
+  - "django"
+  - "typescript"
+  - "javascript\\s+(developer|engineer)"
+  - "product\\s+engineer"
+  - "programer"
+  - "razvojni\\s+in[zž]enjer\\s+softvera"
+  - "developer"
+
+# Oglasi čiji naslov sadrži nešto od ovoga odmah se odbacuju.
+# Dopiši tehnologije/vrste poslova koje ne želiš (npr. "php", "wordpress", "\\.net", "java\\b").
+exclude_title_patterns:
+  - "cnc"
+  - "operater"
+  - "support"
+  - "podr[sš]k"
+  - "sales"
+  - "prodaj"
+  - "business\\s+develop"
+  - "tester|\\bqa\\b|quality assurance"
+  - "student"
+  - "intern(ship)?\\b|praksa"
+  - "\\bstaff\\b|principal|director|head of|\\bvp\\b"
+  - "embedded|firmware"
+  - "android|\\bios\\b|flutter|swift|kotlin"
+  - "salesforce|sap\\b|dynamics|navision|business central|oracle|servicenow"
+  - "php|laravel|symfony|wordpress|magento|drupal|\\.net\\b|\\bnet\\b|c#|\\bjava\\b|golang|\\bgo\\b|ruby|rails|scala|c\\+\\+|rust"
+  - "fanuc|plc|scada|cnc|automation engineer"
+
+# ─── DRUGI TRAG: ostali online poslovi ───────────────────────────────────────
+# Sve što nije developerski posao, ali se radi od kuće (remote) i smije se raditi iz Hrvatske.
+# Onsite ne-developerski poslovi se NE uzimaju.
+online_track: true
+# Naslovi koje u online tragu odmah odbacuješ.
+online_exclude_title_patterns:
+  - "anket"                       # telefonsko anketiranje, anketar/ka
+  - "\\bcati\\b|telefonsk\\w* istra[zž]iv"
+  - "deutsch|kundenbe|sachbearbeit|\\(d/m/w\\)|\\(m/w/d\\)|\\(w/m/d\\)"   # poslovi na njemačkom
+  - "nurse|medical|physician|clinical|pharmac|therap|lije[cč]nik|medicinsk"    # traže licencu
+  - "attorney|lawyer|paralegal|odvjetni"
+  - "\\bcpa\\b|accountant|ra[cč]unovo|tax\\b"
+  - "mlm|passive income|zaradi"
+  - "engineer|developer|programer|architect|devops|\\bsre\\b|in[zž]enjer"   # tehničke uloge idu samo kroz dev trag
+
+# Prioritetne lokacije (onsite/hybrid). Remote dostupan iz Hrvatske/EU ima isti prioritet.
+priority_cities: ["osijek", "zagreb"]
+# Ostatak Hrvatske dolazi niže.
+other_croatia_terms: ["hrvatska", "croatia", "split", "rijeka", "varaždin", "varazdin", "zadar", "pula", "slavonski brod", "vukovar", "čakovec", "cakovec", "dubrovnik", "karlovac", "sisak", "virovitica", "slatina", "požega", "pozega", "đakovo", "dakovo", "vinkovci"]
+
+# Bodovi koji se dodaju na LLM ocjenu ovisno o lokaciji
+tier_bonus:
+  remote_eligible: 10   # remote dostupan iz HR/EU/svijeta
+  priority_city: 10     # Osijek / Zagreb
+  other_croatia: 0
+  unknown: -5           # remote, ali nejasno smiješ li se javiti iz Hrvatske
+
+# Koliko najviše oglasa po pokretanju ide na LLM ocjenjivanje (kontrola troška)
+max_llm_jobs: 60
+# Minimalna konačna ocjena da bi oglas došao na Telegram (po tragu)
+min_score_to_notify:
+  dev: 60
+  online: 60
+# Koliko najviše oglasa po tragu u jednoj obavijesti
+max_notify:
+  dev: 12
+  online: 10
+
+llm:
+  provider: anthropic
+  model: claude-haiku-5-5
+
+sources:
+  himalayas: true
+  remoteok: true
+  jobicy: true
+  remotive: true
+  arbeitnow: false   # uglavnom njemačko tržište i njemački jezik; uključi po želji
+  hn_whoishiring: true
+  posao_hr: true
+  mojposao: true
+
+# Himalayas pretraga (samo oglasi otvoreni kandidatima iz Hrvatske)
+himalayas_queries: ["full stack", "frontend", "backend", "react", "python"]
+# Himalayas pretrage za online trag (tvoje ne-developerske vještine)
+himalayas_online_queries: ["graphic designer", "video editor", "customer support", "virtual assistant", "content", "seo"]
+
+# MojPosao: koliko dana unatrag gledati oglase i koliko stranica otvoriti po pokretanju
+# (u online tragu agent mora otvoriti oglas da vidi piše li "Način rada: Remote")
+mojposao_days: 7
+mojposao_max_pages: 70
