@@ -22,7 +22,10 @@ def classify_location(job: Job, cfg: dict) -> str:
     if job.remote:
         if ELIGIBLE.search(loc):
             return "remote_eligible"
-        if US_ONLY.search(job.location):
+        if US_ONLY.search(job.location) or re.search(r"\bonly\b|asia|oceania|africa", job.location, re.I):
+            return "excluded"
+        # izričit popis zemalja u kojem nema Hrvatske ni Europe
+        if job.location.count(",") >= 2 and job.source not in CROATIAN_SOURCES:
             return "excluded"
         if job.source in CROATIAN_SOURCES:
             return "remote_eligible"

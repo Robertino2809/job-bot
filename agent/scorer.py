@@ -46,7 +46,8 @@ TRACKS = {
             "- Traženo iskustvo: 0-4 godine je dobro; 5+ godina ili jasno senior/lead razina snižava ocjenu."),
     "online": ("ne-developerski posao od kuće; kandidatu trenutno treba bilo kakav legitiman online posao",
                "- Može li ga kandidat realno dobiti i raditi s onim što zna (dizajn, video, web, SEO, sadržaj, "
-               "administracija, korisnička podrška na engleskom ili hrvatskom): najveća težina.\n"
+               "administracija, IT/tehnička podrška, unos podataka, AI training i evaluacija koda, korisnička "
+               "podrška na engleskom ili hrvatskom): najveća težina. Početničke uloge su u redu.\n"
                "- Legitimnost: poznata ili provjerljiva tvrtka, jasan opis posla i plaćanja.\n"
                "- Posao koji traži licencu, certifikat ili iskustvo koje kandidat nema = najviše 30.\n"
                "- Telefonsko anketiranje = 0."),
