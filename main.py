@@ -15,7 +15,7 @@ from datetime import date, datetime
 
 import yaml
 
-from agent import notify, state
+from agent import notify, state, tracker
 from agent.filters import compile_any, prefilter
 from agent.scorer import score_jobs
 from agent.sources import croatia, hn, remote_boards
@@ -72,6 +72,9 @@ def main() -> None:
         profile = f.read()
 
     st = state.load()
+    db = tracker.load_db()
+    if not args.dry_run:
+        tracker.process_updates(db)   # klikovi na gumbe i naredbe od zadnjeg pokretanja
     jobs = collect(cfg, set(st["urls"]))
     kept, stats = prefilter(jobs, cfg)
 
@@ -97,13 +100,25 @@ def main() -> None:
     header = f"Novi oglasi · {datetime.now():%d.%m.%Y. %H:%M} · {len(top)} od {len(fresh)} novih"
     notify.write_digest(fresh, os.path.join(ROOT, "data", "last_run.md"), header)
 
+    top_ids = {j.id for j in top}
+    for j in fresh:
+        tracker.add_found(db, j, notified=j.id in top_ids)
+
     if args.dry_run:
+        tracker.write_dashboard(db, os.path.join(ROOT, "data", "DASHBOARD.md"))
         for j in [x for x in fresh if x.track == "dev"][:15] + [x for x in fresh if x.track == "online"][:25]:
             print(f"{j.final_score:3d} {j.track:6s} [{j.tier:15s}] {j.title[:60]:60s} | {j.company[:25]:25s} | {j.source}")
         return
 
     if top:
-        notify.send_telegram(notify.build_messages(top, header))
+        tracker.send_jobs(db, top, header, notify._fmt)
+    # ponedjeljkom ujutro tjedni sažetak
+    now_utc = datetime.utcnow()
+    if now_utc.weekday() == 0 and now_utc.hour < 7:
+        tracker._tg("sendMessage", chat_id=os.getenv("TELEGRAM_CHAT_ID"),
+                    text=tracker.summary_text(db), parse_mode="HTML")
+    tracker.save_db(db)
+    tracker.write_dashboard(db, os.path.join(ROOT, "data", "DASHBOARD.md"))
     today = date.today().isoformat()
     for j in fresh:
         st["ids"][j.id] = today
