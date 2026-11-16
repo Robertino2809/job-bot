@@ -103,3 +103,37 @@ def arbeitnow() -> list[Job]:
             description=strip_html(j.get("description", "")), posted=_ts(j.get("created_at")),
         ))
     return out
+
+
+def weworkremotely() -> list[Job]:
+    """Službeni RSS (zadnjih ~100 oglasa svih kategorija)."""
+    import xml.etree.ElementTree as ET
+    xml = get("https://weworkremotely.com/remote-jobs.rss", as_json=False)
+    if not xml:
+        return []
+    out = []
+    for it in ET.fromstring(xml.encode("utf-8")).iter("item"):
+        raw = (it.findtext("title") or "").strip()
+        company, _, title = raw.partition(": ")
+        if not title:
+            company, title = "", raw
+        out.append(Job(
+            source="We Work Remotely", title=title, company=company,
+            url=(it.findtext("link") or "").strip(),
+            location=f"Remote ({it.findtext('region') or it.findtext('country') or 'nije navedeno'})",
+            remote=True, description=strip_html(it.findtext("description") or ""),
+            posted=(it.findtext("pubDate") or "")[:16],
+        ))
+    return out
+
+
+def workingnomads() -> list[Job]:
+    data = get("https://www.workingnomads.com/api/exposed_jobs/")
+    out = []
+    for j in data or []:
+        out.append(Job(
+            source="Working Nomads", title=j.get("title", ""), company=j.get("company_name", ""),
+            url=j.get("url", ""), location=f"Remote ({j.get('location') or 'nije navedeno'})", remote=True,
+            description=strip_html(j.get("description", "")), posted=(j.get("pub_date") or "")[:10],
+        ))
+    return out
