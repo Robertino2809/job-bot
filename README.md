@@ -7,6 +7,17 @@ Osobni agent koji nekoliko puta dnevno skuplja nove developerske oglase, filtrir
 - **💻 Developer**: full stack, backend, frontend. Remote dostupan iz HR, Osijek, Zagreb, pa ostatak Hrvatske.
 - **🌐 Ostali online poslovi**: sve što se radi od kuće i smije se raditi iz Hrvatske (dizajn, video, SEO, sadržaj, podrška, administracija...), osim telefonskog anketiranja. Isključi ga s `online_track: false`.
 
+## Praćenje prijava i dashboard
+
+- Svaki oglas stiže na Telegram kao zasebna poruka s gumbima: **✅ Prijavio sam se**, **🙈 Ne zanima**, zatim **💬 Javili su se**, **🎤 Intervju**, **🎉 Ponuda**, **❌ Odbijen** i **↩️ Poništi**.
+- Agent klikove obradi na idućem pokretanju (najviše 3 sata, ili odmah ako ručno pokreneš workflow) i osvježi poruku sa statusom.
+- Naredbe u chatu s botom:
+  - `/dodaj Naziv | Tvrtka | link` za prijavu poslanu izvan agenta (HZZ, mail firmi...)
+  - `/stats` za sažetak
+- Ponedjeljkom ujutro stiže tjedni sažetak.
+- **Dashboard:** [`data/DASHBOARD.md`](data/DASHBOARD.md) s brojkama, tjednim grafom, statistikom po izvoru, popisom aktivnih prijava i podsjetnikom za follow-up nakon 7 dana.
+- Svi podaci su u `data/jobs.json`.
+
 ## Izvori
 
 | Izvor | Kako | Napomena |
