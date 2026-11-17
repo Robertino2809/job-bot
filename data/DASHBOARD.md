@@ -1,6 +1,6 @@
 # 📊 Job Agent – dashboard
 
-_Osvježeno: 16.11.2026. 23:29 (UTC)_
+_Osvježeno: 17.11.2026. 01:05 (UTC)_
 
 | Pronađeno | Prijavljeno | Javili su se | Intervjui | Ponude | Odbijeno |
 |:-:|:-:|:-:|:-:|:-:|:-:|
