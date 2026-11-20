@@ -1,316 +1,273 @@
-# Novi oglasi · 20.11.2026. 14:26 · 8 od 61 novih
+# Novi oglasi · 20.11.2026. 22:00 · 9 od 53 novih
 
 # 💻 Developer
 
-## 70 · [Front-End Engineer, UX/UI](https://weworkremotely.com/remote-jobs/beyondtrust-front-end-engineer-ux-ui)
-BeyondTrust · 🌍 Remote · We Work Remotely  
-Lokacija: Remote (Anywhere in the World)  
-Preklapanje stacka: react, next, typescript, rest, graph (bez LLM-a)
-
-## 67 · [Senior Fullstack Engineer, Customer Context](https://weworkremotely.com/remote-jobs/postscript-senior-fullstack-engineer-customer-context)
+## 73 · [Senior Software Engineer, Full Stack (80% backend)](https://weworkremotely.com/remote-jobs/postscript-senior-software-engineer-full-stack-80-backend)
 Postscript · 🌍 Remote · We Work Remotely  
 Lokacija: Remote (Anywhere in the World)  
-Preklapanje stacka: react, typescript, python, rest, aws, fullstack (bez LLM-a)
+Preklapanje stacka: react, typescript, python, rest, aws, full stack (bez LLM-a)
+
+## 35 · [Software Engineer](https://weworkremotely.com/remote-jobs/upsun-software-engineer)
+Upsun · 🌍 Remote · We Work Remotely  
+Lokacija: Remote (Anywhere in the World)  
+Preklapanje stacka: next, typescript, python, rest (bez LLM-a)
 
 # 🌐 Ostali online poslovi
 
-## 77 · [Senior Sales Training and Enablement Manager](https://weworkremotely.com/remote-jobs/tebra-senior-sales-training-and-enablement-manager)
-Tebra · 🌍 Remote · We Work Remotely  
+## 77 · [Communications Specialist](https://weworkremotely.com/remote-jobs/twilio-communications-specialist)
+Twilio · 🌍 Remote · We Work Remotely  
 Lokacija: Remote (Anywhere in the World)  
-Vještine: design, video, content, social media, support, admin (bez LLM-a)
+Vještine: design, edit, content, social media, web, support (bez LLM-a)
 
-## 77 · [Technical Support Engineer II - Costa Rica, Colombia, Mexico](https://weworkremotely.com/remote-jobs/storyblok-technical-support-engineer-ii-costa-rica-colombia-mexico)
-Storyblok · 🌍 Remote · We Work Remotely  
-Lokacija: Remote (Anywhere in the World)  
-Vještine: video, edit, content, web, english, support (bez LLM-a)
+## 70 · [Velocity, Sales Director - USA & Europe](https://remoteOK.com/remote-jobs/remote-velocity-sales-director-usa-europe-storyblok-1137845)
+Storyblok · 🌍 Remote · RemoteOK  
+Lokacija: Remote (Worldwide)  
+Vještine: design, edit, content, web, admin (bez LLM-a)
 
-## 70 · [Senior Product Manager](https://weworkremotely.com/remote-jobs/tebra-senior-product-manager)
-Tebra · 🌍 Remote · We Work Remotely  
-Lokacija: Remote (Anywhere in the World)  
-Vještine: design, video, social media, support, admin (bez LLM-a)
-
-## 70 · [Client Services Analyst - Swedish](https://weworkremotely.com/remote-jobs/bybit-client-services-analyst-swedish)
+## 70 · [Compliance Officer/MLRO](https://weworkremotely.com/remote-jobs/bybit-compliance-officer-mlro)
 Bybit · 🌍 Remote · We Work Remotely  
 Lokacija: Remote (Anywhere in the World)  
 Vještine: design, web, english, support, admin (bez LLM-a)
 
-## 63 · [(fluent English) Customer Support Consultant (EU, remote)](https://himalayas.app/companies/supportyourapp/jobs/fluent-english-customer-support-consultant-eu-remote?utm_source=api)
-SupportYourApp · 🌍 Remote · Himalayas  
-Lokacija: Remote (Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands) – otvoreno za HR  
-Vještine: web, english, support, admin (bez LLM-a)
+## 63 · [Business Development Assistant](https://remoteOK.com/remote-jobs/remote-business-development-assistant-bybit-1137836)
+Bybit · 🌍 Remote · RemoteOK  
+Lokacija: Remote (Europe)  
+Vještine: design, web, english, support (bez LLM-a)
 
-## 63 · [(fluent English) Application Support Specialist (EU, remote)](https://himalayas.app/companies/supportyourapp/jobs/fluent-english-application-support-specialist-eu-remote?utm_source=api)
-SupportYourApp · 🌍 Remote · Himalayas  
-Lokacija: Remote (Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands) – otvoreno za HR  
-Vještine: web, english, support, admin (bez LLM-a)
-
-## 56 · [Polish AI Data Rater](https://himalayas.app/companies/welocalize/jobs/polish-ai-data-rater-3313626938?utm_source=api)
-Welocalize · 🌍 Remote · Himalayas  
-Lokacija: Remote (Worldwide) – otvoreno za HR  
-Vještine: web, english, support (bez LLM-a)
-
-## 56 · [Accounting Manager](https://jobicy.com/jobs/163517-accounting-manager-3)
-saas.group · 🌍 Remote · Jobicy  
-Lokacija: Remote (Europe) – otvoreno za HR  
-Vještine: design, english, support (bez LLM-a)
-
-## 56 · [Head of Sales](https://jobicy.com/jobs/156020-head-of-sales-2)
-RevenueCat · 🌍 Remote · Jobicy  
-Lokacija: Remote (EMEA,  LATAM,  Canada,  USA) – otvoreno za HR  
-Vještine: design, edit, support (bez LLM-a)
-
-## 56 · [Conceptual Copywriter](https://jobicy.com/jobs/153612-conceptual-copywriter)
-Superside · 🌍 Remote · Jobicy  
-Lokacija: Remote (Anywhere) – otvoreno za HR  
-Vještine: design, english, support (bez LLM-a)
-
-## 56 · [Enterprise Account Executive - TOLA](https://weworkremotely.com/remote-jobs/tines-enterprise-account-executive-tola)
-Tines · 🌍 Remote · We Work Remotely  
+## 63 · [Escalation Engineer](https://weworkremotely.com/remote-jobs/cockroach-labs-escalation-engineer)
+Cockroach Labs · 🌍 Remote · We Work Remotely  
 Lokacija: Remote (Anywhere in the World)  
-Vještine: design, canva, support (bez LLM-a)
+Vještine: design, video, content, support (bez LLM-a)
 
-## 56 · [APJ Communications Lead](https://weworkremotely.com/remote-jobs/dropbox-apj-communications-lead)
-Dropbox · 🌍 Remote · We Work Remotely  
+## 63 · [Ecosystem Engineer](https://weworkremotely.com/remote-jobs/ritual-ecosystem-engineer)
+Ritual · 🌍 Remote · We Work Remotely  
 Lokacija: Remote (Anywhere in the World)  
-Vještine: edit, content, support (bez LLM-a)
+Vještine: design, content, web, support (bez LLM-a)
 
-## 56 · [Customer Success Manager II - EMEA](https://weworkremotely.com/remote-jobs/tines-customer-success-manager-ii-emea)
-Tines · 🌍 Remote · We Work Remotely  
+## 63 · [Senior Performance Marketing Manager, Paid Social](https://weworkremotely.com/remote-jobs/gusto-inc-senior-performance-marketing-manager-paid-social)
+Gusto, Inc. · 🌍 Remote · We Work Remotely  
 Lokacija: Remote (Anywhere in the World)  
-Vještine: design, canva, support (bez LLM-a)
+Vještine: design, content, web, support (bez LLM-a)
 
-## 56 · [PreSales Solutions Engineer](https://weworkremotely.com/remote-jobs/sumo-logic-presales-solutions-engineer)
-Sumo Logic · 🌍 Remote · We Work Remotely  
+## 63 · [Senior Solution Engineer (Pre-sales)](https://weworkremotely.com/remote-jobs/apollo-graphql-senior-solution-engineer-pre-sales)
+Apollo GraphQL · 🌍 Remote · We Work Remotely  
 Lokacija: Remote (Anywhere in the World)  
-Vještine: design, web, support (bez LLM-a)
+Vještine: design, content, web, support (bez LLM-a)
 
-## 56 · [Manager Security Engineer, Operations](https://weworkremotely.com/remote-jobs/fivetran-manager-security-engineer-operations)
-Fivetran  · 🌍 Remote · We Work Remotely  
+## 56 · [Senior Product Marketing Manager](https://weworkremotely.com/remote-jobs/postscript-senior-product-marketing-manager)
+Postscript · 🌍 Remote · We Work Remotely  
 Lokacija: Remote (Anywhere in the World)  
-Vještine: design, video, support (bez LLM-a)
+Vještine: content, shopify, web (bez LLM-a)
 
-## 56 · [Senior Security Engineer](https://weworkremotely.com/remote-jobs/squarespace-senior-security-engineer)
-Squarespace · 🌍 Remote · We Work Remotely  
+## 56 · [Senior Product Designer (Remote)](https://weworkremotely.com/remote-jobs/seekout-senior-product-designer-remote)
+SeekOut · 🌍 Remote · We Work Remotely  
 Lokacija: Remote (Anywhere in the World)  
-Vještine: design, social media, web (bez LLM-a)
+Vještine: design, figma, support (bez LLM-a)
 
-## 56 · [Account Executive, Mid Market (Southeast)](https://weworkremotely.com/remote-jobs/samsara-account-executive-mid-market-southeast)
-Samsara · 🌍 Remote · We Work Remotely  
-Lokacija: Remote (Anywhere in the World)  
-Vještine: design, video, support (bez LLM-a)
-
-## 56 · [Don't see what you are looking for?](https://weworkremotely.com/remote-jobs/modern-health-don-t-see-what-you-are-looking-for)
-Modern Health · 🌍 Remote · We Work Remotely  
+## 56 · [Field & Partner Marketing Manager, Public Sector](https://weworkremotely.com/remote-jobs/beyondtrust-field-partner-marketing-manager-public-sector)
+BeyondTrust · 🌍 Remote · We Work Remotely  
 Lokacija: Remote (Anywhere in the World)  
 Vještine: design, content, support (bez LLM-a)
 
-## 56 · [Alert LPN](https://weworkremotely.com/remote-jobs/cadence-health-alert-lpn)
-Cadence Health · 🌍 Remote · We Work Remotely  
+## 56 · [Senior Customer Success Manager](https://weworkremotely.com/remote-jobs/wrike-senior-customer-success-manager)
+Wrike · 🌍 Remote · We Work Remotely  
 Lokacija: Remote (Anywhere in the World)  
-Vještine: design, web, support (bez LLM-a)
+Vještine: web, support, admin (bez LLM-a)
 
-## 56 · [Accounting Manager, Accounts Receivable](https://weworkremotely.com/remote-jobs/databricks-accounting-manager-accounts-receivable)
-Databricks · 🌍 Remote · We Work Remotely  
+## 56 · [Senior CloudOps Engineer (Network Engineer)](https://weworkremotely.com/remote-jobs/wrike-senior-cloudops-engineer-network-engineer)
+Wrike · 🌍 Remote · We Work Remotely  
+Lokacija: Remote (Anywhere in the World)  
+Vještine: design, english, support (bez LLM-a)
+
+## 56 · [Data Analyst](https://weworkremotely.com/remote-jobs/talkspace-data-analyst)
+Talkspace · 🌍 Remote · We Work Remotely  
 Lokacija: Remote (Anywhere in the World)  
 Vještine: design, edit, support (bez LLM-a)
 
-## 49 · [Retail Customer Support Specialist](https://himalayas.app/companies/micro1/jobs/retail-customer-support-specialist?utm_source=api)
-micro1 · 🌍 Remote · Himalayas  
-Lokacija: Remote (Worldwide) – otvoreno za HR  
-Plaća: 18–28 USD/hourly  
-Vještine: english, support (bez LLM-a)
-
-## 49 · [Telecommunications Customer Support Specialist](https://himalayas.app/companies/micro1/jobs/telecommunications-customer-support-specialist?utm_source=api)
-micro1 · 🌍 Remote · Himalayas  
-Lokacija: Remote (Worldwide) – otvoreno za HR  
-Plaća: 18–28 USD/hourly  
-Vještine: content, support (bez LLM-a)
-
-## 49 · [Head of Customer Growth](https://jobicy.com/jobs/156023-head-of-customer-growth)
-RevenueCat · 🌍 Remote · Jobicy  
-Lokacija: Remote (EMEA,  LATAM,  Canada,  USA) – otvoreno za HR  
-Vještine: design, support (bez LLM-a)
-
-## 49 · [Senior Manager, Solutions Engineering](https://weworkremotely.com/remote-jobs/fin-senior-manager-solutions-engineering)
-Fin · 🌍 Remote · We Work Remotely  
+## 56 · [Care Coordinator Manager](https://weworkremotely.com/remote-jobs/talkspace-care-coordinator-manager)
+Talkspace · 🌍 Remote · We Work Remotely  
 Lokacija: Remote (Anywhere in the World)  
-Vještine: design, support (bez LLM-a)
+Vještine: design, edit, support (bez LLM-a)
 
-## 49 · [Mid-Market Account Executive](https://weworkremotely.com/remote-jobs/launchdarkly-mid-market-account-executive)
-LaunchDarkly · 🌍 Remote · We Work Remotely  
+## 56 · [Don't see a role that fits?](https://weworkremotely.com/remote-jobs/ritual-don-t-see-a-role-that-fits)
+Ritual · 🌍 Remote · We Work Remotely  
 Lokacija: Remote (Anywhere in the World)  
-Vještine: design, support (bez LLM-a)
+Vještine: design, web, support (bez LLM-a)
 
-## 49 · [Senior Forward Deployed Data Scientist](https://weworkremotely.com/remote-jobs/fin-senior-forward-deployed-data-scientist)
-Fin · 🌍 Remote · We Work Remotely  
-Lokacija: Remote (Anywhere in the World)  
-Vještine: design, support (bez LLM-a)
-
-## 49 · [Facility Security Officer](https://weworkremotely.com/remote-jobs/cribl-facility-security-officer)
-Cribl · 🌍 Remote · We Work Remotely  
-Lokacija: Remote (Anywhere in the World)  
-Vještine: design, support (bez LLM-a)
-
-## 49 · [Director of Security Research, Cribl Detect](https://weworkremotely.com/remote-jobs/cribl-director-of-security-research-cribl-detect)
-Cribl · 🌍 Remote · We Work Remotely  
-Lokacija: Remote (Anywhere in the World)  
-Vještine: content, support (bez LLM-a)
-
-## 49 · [Head of Growth](https://weworkremotely.com/remote-jobs/postscript-head-of-growth)
-Postscript · 🌍 Remote · We Work Remotely  
-Lokacija: Remote (Anywhere in the World)  
-Vještine: design, shopify (bez LLM-a)
-
-## 49 · [Engineering Manager - Bank Accounts](https://weworkremotely.com/remote-jobs/mercury-engineering-manager-bank-accounts)
-Mercury · 🌍 Remote · We Work Remotely  
-Lokacija: Remote (Anywhere in the World)  
-Vještine: design, support (bez LLM-a)
-
-## 49 · [Americas Sales Business Partner Manager](https://weworkremotely.com/remote-jobs/twilio-americas-sales-business-partner-manager)
-Twilio · 🌍 Remote · We Work Remotely  
-Lokacija: Remote (Anywhere in the World)  
-Vještine: web, support (bez LLM-a)
-
-## 49 · [Customer Support Specialist - Risk](https://weworkremotely.com/remote-jobs/mercury-customer-support-specialist-risk)
-Mercury · 🌍 Remote · We Work Remotely  
-Lokacija: Remote (Anywhere in the World)  
-Vještine: english, support (bez LLM-a)
-
-## 49 · [Forward Deployed Engineer (SDEV)](https://weworkremotely.com/remote-jobs/pagerduty-forward-deployed-engineer-sdev)
-PagerDuty · 🌍 Remote · We Work Remotely  
-Lokacija: Remote (Anywhere in the World)  
-Vještine: design, support (bez LLM-a)
-
-## 49 · [Senior Customer Support Engineer](https://weworkremotely.com/remote-jobs/collibra-senior-customer-support-engineer)
-Collibra · 🌍 Remote · We Work Remotely  
-Lokacija: Remote (Anywhere in the World)  
-Vještine: web, support (bez LLM-a)
-
-## 49 · [Senior Platform Security Engineer](https://weworkremotely.com/remote-jobs/discord-senior-platform-security-engineer)
-Discord · 🌍 Remote · We Work Remotely  
-Lokacija: Remote (Anywhere in the World)  
-Vještine: design, video (bez LLM-a)
-
-## 49 · [Engineering Manager, Machine Learning - Safety](https://weworkremotely.com/remote-jobs/discord-engineering-manager-machine-learning-safety-1)
-Discord · 🌍 Remote · We Work Remotely  
-Lokacija: Remote (Anywhere in the World)  
-Vještine: video, content (bez LLM-a)
-
-## 42 · [Sales Development Associate](https://himalayas.app/companies/clera/jobs/sales-development-associate?utm_source=api)
-Clera · 🌍 Remote · Himalayas  
-Lokacija: Remote (Worldwide) – otvoreno za HR  
-Plaća: 60,000–80,000 USD/annual  
-Vještine: support (bez LLM-a)
-
-## 42 · [Vietnamese Voice Actor - AI Trainer](https://himalayas.app/companies/inv/jobs/vietnamese-voice-actor-ai-trainer?utm_source=api)
-Invisible Technologies · 🌍 Remote · Himalayas  
-Lokacija: Remote (Worldwide) – otvoreno za HR  
-Vještine: design (bez LLM-a)
-
-## 42 · [Ads Quality Rater - Croatian (Croatia)](https://jobicy.com/jobs/153557-ads-quality-rater-croatian-croatia)
-Welo Global · 🌍 Remote · Jobicy  
-Lokacija: Remote (Croatia) – otvoreno za HR  
-Vještine: english (bez LLM-a)
-
-## 42 · [Enterprise Acquisition Account Executive](https://weworkremotely.com/remote-jobs/launchdarkly-enterprise-acquisition-account-executive)
-LaunchDarkly · 🌍 Remote · We Work Remotely  
-Lokacija: Remote (Anywhere in the World)  
-Vještine: design (bez LLM-a)
-
-## 42 · [Account Executive III](https://weworkremotely.com/remote-jobs/sumo-logic-account-executive-iii)
-Sumo Logic · 🌍 Remote · We Work Remotely  
-Lokacija: Remote (Anywhere in the World)  
-Vještine: web (bez LLM-a)
-
-## 42 · [Don’t see what you’re looking for?](https://weworkremotely.com/remote-jobs/modern-health-don-t-see-what-you-re-looking-for)
-Modern Health · 🌍 Remote · We Work Remotely  
-Lokacija: Remote (Anywhere in the World)  
-Vještine: support (bez LLM-a)
-
-## 42 · [Future Openings -  Enterprise Account Executive](https://weworkremotely.com/remote-jobs/pagerduty-future-openings-enterprise-account-executive)
-PagerDuty · 🌍 Remote · We Work Remotely  
-Lokacija: Remote (Anywhere in the World)  
-Vještine: support (bez LLM-a)
-
-## 42 · [Engagement Advisor](https://weworkremotely.com/remote-jobs/elation-health-engagement-advisor)
+## 56 · [Head of Design](https://weworkremotely.com/remote-jobs/elation-health-head-of-design)
 Elation Health · 🌍 Remote · We Work Remotely  
 Lokacija: Remote (Anywhere in the World)  
-Vještine: support (bez LLM-a)
+Vještine: design, content, support (bez LLM-a)
 
-## 42 · [Customer Success Manager, Small Group](https://weworkremotely.com/remote-jobs/elation-health-customer-success-manager-small-group)
-Elation Health · 🌍 Remote · We Work Remotely  
+## 49 · [Vice President, Public Sector](https://remoteOK.com/remote-jobs/remote-vice-president-public-sector-bitwarden-1137843)
+Bitwarden · 🌍 Remote · RemoteOK  
+Lokacija: Remote (Worldwide)  
+Vještine: design, support (bez LLM-a)
+
+## 49 · [Director, Enterprise Sales](https://remoteOK.com/remote-jobs/remote-director-enterprise-sales-abnormal-1137841)
+Abnormal · 🌍 Remote · RemoteOK  
+Lokacija: Remote (Europe)  
+Vještine: content, support (bez LLM-a)
+
+## 49 · [Regional MSP Partner Manager, Benelux](https://remoteOK.com/remote-jobs/remote-regional-msp-partner-manager-benelux-everpure-1137831)
+Everpure · 🌍 Remote · RemoteOK  
+Lokacija: Remote (Europe)  
+Vještine: design, support (bez LLM-a)
+
+## 49 · [Affirm Bank Strategic Finance Lead](https://weworkremotely.com/remote-jobs/affirm-affirm-bank-strategic-finance-lead)
+Affirm · 🌍 Remote · We Work Remotely  
 Lokacija: Remote (Anywhere in the World)  
-Vještine: support (bez LLM-a)
+Vještine: design, support (bez LLM-a)
 
-## 42 · [Applied Scientist II - Advertiser Optimization](https://weworkremotely.com/remote-jobs/instacart-applied-scientist-ii-advertiser-optimization)
-Instacart · 🌍 Remote · We Work Remotely  
+## 49 · [Accounting Manager](https://weworkremotely.com/remote-jobs/affirm-accounting-manager)
+Affirm · 🌍 Remote · We Work Remotely  
 Lokacija: Remote (Anywhere in the World)  
-Vještine: design (bez LLM-a)
+Vještine: design, support (bez LLM-a)
 
-## 35 · [Account Director](https://jobicy.com/jobs/151032-account-director)
-Superside · 🌍 Remote · Jobicy  
-Lokacija: Remote (Anywhere) – otvoreno za HR  
-Vještine: slabo (bez LLM-a)
+## 49 · [Senior Implementation Manager](https://weworkremotely.com/remote-jobs/asana-senior-implementation-manager)
+Asana · 🌍 Remote · We Work Remotely  
+Lokacija: Remote (Anywhere in the World)  
+Vještine: design, support (bez LLM-a)
 
-## 30 · [Dutch AI Data Rater](https://himalayas.app/companies/welocalize/jobs/dutch-ai-data-rater-1629909044?utm_source=api)
-Welocalize · 🌍 Remote · Himalayas  
-Lokacija: Remote (Worldwide) – otvoreno za HR  
-Vještine: web, english, support (bez LLM-a)
+## 48 · [Technical Lead Norm Compliance](https://remoteOK.com/remote-jobs/remote-technical-lead-norm-compliance-norm-1137835)
+Norm · ❔ Remote (nejasno za HR) · RemoteOK  
+Lokacija: Remote (nije navedeno)  
+Vještine: design, content, web, support (bez LLM-a)
 
-## 30 · [Manager, Legal Programs, Privacy & AI (EU/UK)](https://jobicy.com/jobs/163445-manager-legal-programs-privacy-ai-eu-uk)
-hims &#038; hers · 🌍 Remote · Jobicy  
-Lokacija: Remote (Europe) – otvoreno za HR  
-Vještine: design, support, admin (bez LLM-a)
+## 42 · [GSI Specialty Seller, Identity Resilience (Global)](https://remoteOK.com/remote-jobs/remote-gsi-specialty-seller-identity-resilience-global-rubrik-job-board-1137830)
+Rubrik Job Board · 🌍 Remote · RemoteOK  
+Lokacija: Remote (US Only)  
+Vještine: support (bez LLM-a)
 
-## 30 · [Senior Counsel, Privacy & AI (EU/UK)](https://jobicy.com/jobs/163442-senior-counsel-privacy-ai-eu-uk)
-hims &#038; hers · 🌍 Remote · Jobicy  
-Lokacija: Remote (Europe) – otvoreno za HR  
-Vještine: design, support, admin (bez LLM-a)
-
-## 30 · [SAR Image Annotation Consultant](https://jobicy.com/jobs/163438-sar-image-annotation-consultant)
-ICEYE · 🌍 Remote · Jobicy  
+## 42 · [3PL Operations Manager](https://jobicy.com/jobs/163561-3pl-operations-manager-2)
+Nebius · 🌍 Remote · Jobicy  
 Lokacija: Remote (Europe) – otvoreno za HR  
 Vještine: support (bez LLM-a)
 
-## 30 · [Senior Director, Compensation & Benefits](https://jobicy.com/jobs/163415-senior-director-compensation-benefits)
-Consensys · 🌍 Remote · Jobicy  
-Lokacija: Remote (EMEA,  USA) – otvoreno za HR  
-Vještine: design, web, support, admin (bez LLM-a)
-
-## 30 · [Inside Solutions Engineer](https://weworkremotely.com/remote-jobs/beyondtrust-inside-solutions-engineer)
+## 42 · [Lead-to-Cash Business Partner](https://weworkremotely.com/remote-jobs/beyondtrust-lead-to-cash-business-partner)
 BeyondTrust · 🌍 Remote · We Work Remotely  
 Lokacija: Remote (Anywhere in the World)  
-Vještine: web, support (bez LLM-a)
+Vještine: support (bez LLM-a)
 
-## 30 · [Senior Solutions Consultant](https://weworkremotely.com/remote-jobs/forter-senior-solutions-consultant)
-Forter · 🌍 Remote · We Work Remotely  
+## 42 · [A.I. Engineering Intern (Remote)](https://weworkremotely.com/remote-jobs/sezzle-a-i-engineering-intern-remote)
+Sezzle · 🌍 Remote · We Work Remotely  
+Lokacija: Remote (Anywhere in the World)  
+Vještine: design (bez LLM-a)
+
+## 42 · [Account Executive - DoW - DISA/Fourth Estate](https://weworkremotely.com/remote-jobs/zscaler-account-executive-dow-disa-fourth-estate)
+Zscaler · 🌍 Remote · We Work Remotely  
+Lokacija: Remote (Anywhere in the World)  
+Vještine: support (bez LLM-a)
+
+## 42 · [Account Executive, Commercial - Ohio](https://weworkremotely.com/remote-jobs/zscaler-account-executive-commercial-ohio)
+Zscaler · 🌍 Remote · We Work Remotely  
+Lokacija: Remote (Anywhere in the World)  
+Vještine: support (bez LLM-a)
+
+## 42 · [Compliance Program Manager](https://weworkremotely.com/remote-jobs/planetscale-compliance-program-manager)
+PlanetScale · 🌍 Remote · We Work Remotely  
+Lokacija: Remote (Anywhere in the World)  
+Vještine: support (bez LLM-a)
+
+## 42 · [Enterprise Customer Success Manager](https://weworkremotely.com/remote-jobs/elation-health-enterprise-customer-success-manager)
+Elation Health · 🌍 Remote · We Work Remotely  
+Lokacija: Remote (Anywhere in the World)  
+Vještine: support (bez LLM-a)
+
+## 42 · [Senior / Staff Threat Intelligence Analyst, Hacks](https://weworkremotely.com/remote-jobs/trm-labs-senior-staff-threat-intelligence-analyst-hacks)
+TRM Labs · 🌍 Remote · We Work Remotely  
+Lokacija: Remote (Anywhere in the World)  
+Vještine: design (bez LLM-a)
+
+## 41 · [Marketing and Communications Officer](https://remoteOK.com/remote-jobs/remote-marketing-and-communications-officer-niki-digital-engineering-1137838)
+NIKI Digital Engineering · ❔ Remote (nejasno za HR) · RemoteOK  
+Lokacija: Remote (nije navedeno)  
+Vještine: design, english, support (bez LLM-a)
+
+## 41 · [Postdoc PhD PhD cand. Physics Computer Science](https://remoteOK.com/remote-jobs/remote-postdoc-phd-phd-cand-physics-computer-science-niki-digital-engineering-1137837)
+NIKI Digital Engineering · ❔ Remote (nejasno za HR) · RemoteOK  
+Lokacija: Remote (nije navedeno)  
+Vještine: design, english, support (bez LLM-a)
+
+## 35 · [Don’t See the Right Role? Join Our Talent Community!](https://weworkremotely.com/remote-jobs/stockx-don-t-see-the-right-role-join-our-talent-community)
+StockX · 🌍 Remote · We Work Remotely  
+Lokacija: Remote (Anywhere in the World)  
+Vještine: slabo (bez LLM-a)
+
+## 35 · [Principal DevSecOps Engineer](https://weworkremotely.com/remote-jobs/upgrade-principal-devsecops-engineer)
+Upgrade · 🌍 Remote · We Work Remotely  
+Lokacija: Remote (Anywhere in the World)  
+Vještine: slabo (bez LLM-a)
+
+## 30 · [Account Executive - Public Sector Germany - Defense (Bundeswehr)](https://weworkremotely.com/remote-jobs/celonis-account-executive-public-sector-germany-defense-bundeswehr)
+Celonis · 🌍 Remote · We Work Remotely  
+Lokacija: Remote (Anywhere in the World)  
+Vještine: design, video, english, support (bez LLM-a)
+
+## 30 · [Account Executive - Cross Industries](https://weworkremotely.com/remote-jobs/celonis-account-executive-cross-industries)
+Celonis · 🌍 Remote · We Work Remotely  
+Lokacija: Remote (Anywhere in the World)  
+Vještine: design, video, english, support (bez LLM-a)
+
+## 30 · [Account Executive, DACH](https://weworkremotely.com/remote-jobs/cockroach-labs-account-executive-dach)
+Cockroach Labs · 🌍 Remote · We Work Remotely  
 Lokacija: Remote (Anywhere in the World)  
 Vještine: design, support (bez LLM-a)
 
-## 30 · [Account Executive, Mid-Market - DACH](https://weworkremotely.com/remote-jobs/samsara-account-executive-mid-market-dach)
-Samsara · 🌍 Remote · We Work Remotely  
-Lokacija: Remote (Anywhere in the World)  
-Vještine: design, video, support (bez LLM-a)
-
-## 30 · [Bilingual CX Specialist (French)](https://weworkremotely.com/remote-jobs/instacart-bilingual-cx-specialist-french)
-Instacart · 🌍 Remote · We Work Remotely  
-Lokacija: Remote (Anywhere in the World)  
-Vještine: content, support (bez LLM-a)
-
-## 30 · [Per Diem Digital Clinician | MD/DO (CA license)](https://weworkremotely.com/remote-jobs/galileo-per-diem-digital-clinician-md-do-ca-license)
-Galileo · 🌍 Remote · We Work Remotely  
-Lokacija: Remote (Anywhere in the World)  
-Vještine: design, video, english (bez LLM-a)
-
-## 30 · [Client Services Analyst - French](https://weworkremotely.com/remote-jobs/bybit-client-services-analyst-french)
+## 30 · [Country Manager](https://weworkremotely.com/remote-jobs/bybit-country-manager)
 Bybit · 🌍 Remote · We Work Remotely  
 Lokacija: Remote (Anywhere in the World)  
-Vještine: design, web, english, support, admin (bez LLM-a)
+Vještine: design, social media, web, english, support, admin (bez LLM-a)
 
-## 15 · [Graphic Designer](https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer)
-Cata-Kor · 🌍 Remote · We Work Remotely  
+## 30 · [Customer Service Agent](https://weworkremotely.com/remote-jobs/sezzle-customer-service-agent)
+Sezzle · 🌍 Remote · We Work Remotely  
 Lokacija: Remote (Anywhere in the World)  
-Oglas jasno traži kandidate koji su trenutno u SAD-u, a kandidat je iz Hrvatske, pa se ne može javiti; uz to traži 2+ godine UX/UI iskustva i B2 engleski uz iskustvo u US e-commerceu.
+Vještine: design, english, support (bez LLM-a)
 
-⚠️ Samo kandidati koji su trenutno u SAD-u; Traži najmanje 2 godine UX/UI iskustva; Iskustvo s US e-commerce/retail tržištem; Nema jasnog podatka o plaći ni uvjetima rada
+## 30 · [Commercial Finance Manager, Carrier Relations](https://weworkremotely.com/remote-jobs/twilio-commercial-finance-manager-carrier-relations)
+Twilio · 🌍 Remote · We Work Remotely  
+Lokacija: Remote (Anywhere in the World)  
+Vještine: design, web, support (bez LLM-a)
+
+## 30 · [Senior DevOps Engineer](https://weworkremotely.com/remote-jobs/ledgy-senior-devops-engineer)
+Ledgy · 🌍 Remote · We Work Remotely  
+Lokacija: Remote (Anywhere in the World)  
+Vještine: design, support (bez LLM-a)
+
+## 30 · [Head of Design](https://weworkremotely.com/remote-jobs/ledgy-head-of-design)
+Ledgy · 🌍 Remote · We Work Remotely  
+Lokacija: Remote (Anywhere in the World)  
+Vještine: design, figma, english (bez LLM-a)
+
+## 30 · [Senior Product Manager, Field Systems (Salesforce)](https://weworkremotely.com/remote-jobs/smartsheet-senior-product-manager-field-systems-salesforce)
+Smartsheet · 🌍 Remote · We Work Remotely  
+Lokacija: Remote (Anywhere in the World)  
+Vještine: design, support, admin (bez LLM-a)
+
+## 30 · [Engagement Manager](https://weworkremotely.com/remote-jobs/smartsheet-engagement-manager)
+Smartsheet · 🌍 Remote · We Work Remotely  
+Lokacija: Remote (Anywhere in the World)  
+Vještine: design, web, support (bez LLM-a)
+
+## 30 · [Founding Tech Lead (GrowthBricks)](https://weworkremotely.com/remote-jobs/jetbrains-founding-tech-lead-growthbricks)
+JetBrains · 🌍 Remote · We Work Remotely  
+Lokacija: Remote (Anywhere in the World)  
+Vještine: design (bez LLM-a)
+
+## 30 · [Entrepreneur in Residence/Product Lead](https://weworkremotely.com/remote-jobs/jetbrains-entrepreneur-in-residence-product-lead)
+JetBrains · 🌍 Remote · We Work Remotely  
+Lokacija: Remote (Anywhere in the World)  
+Vještine: design, support (bez LLM-a)
+
+## 15 · [Engineer Software Defined Vehicle Simulation and Development](https://remoteOK.com/remote-jobs/remote-engineer-software-defined-vehicle-simulation-and-development-niki-digital-engineering-1137839)
+NIKI Digital Engineering · ❔ Remote (nejasno za HR) · RemoteOK  
+Lokacija: Remote (nije navedeno)  
+Vještine: design, english, support (bez LLM-a)
+
+## 13 · [Integrated Marketing Manager, Global Programs](https://remoteOK.com/remote-jobs/remote-integrated-marketing-manager-global-programs-abnormal-1137829)
+Abnormal · 🌍 Remote · RemoteOK  
+Lokacija: Remote (US Only)  
+Oglas je isključivo za remote u SAD-u, pa se kandidat iz Hrvatske ne može javiti, a uloga (Integrated Marketing Manager) je managerska i izvan njegovog iskustva.
+
+⚠️ Remote samo za SAD (US Only); Managerska uloga s Fortune 1000 fokusom, bez relevantnog iskustva u B2B marketingu; Nije u skladu s ciljanim developerskim ili kandidatovim online ulogama
 
