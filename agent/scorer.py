@@ -133,10 +133,26 @@ def _llm_score(job: Job, profile: str, model: str, key: str) -> tuple[int, str, 
     msg = PROMPT.format(profile=profile, track_desc=desc, track_rules=rules, title=job.title, company=job.company,
                         location=job.location or "nije navedeno", source=job.source,
                         description=job.description[:2500])
-    resp = llm_post({"model": model, "max_tokens": 300, "messages": [{"role": "user", "content": msg}]}, key)
-    text = "".join(b.get("text", "") for b in resp.get("content", []))
-    data = json.loads(re.search(r"\{.*\}", text, re.S).group(0))
+    resp = llm_post({"model": model, "max_tokens": 1200, "messages": [{"role": "user", "content": msg}]}, key)
+    data = parse_json(resp)
     return int(data["score"]), str(data.get("reason", "")), list(data.get("red_flags", []))
+
+
+def parse_json(resp: dict) -> dict:
+    """Izvuci JSON iz odgovora; podnosi tekst oko JSON-a i odsječen kraj."""
+    text = "".join(b.get("text", "") for b in resp.get("content", []) if b.get("type") == "text")
+    m = re.search(r"\{.*\}", text, re.S)
+    if m:
+        try:
+            return json.loads(m.group(0))
+        except json.JSONDecodeError:
+            pass
+    score = re.search(r'"score"\s*:\s*(\d+)', text)
+    if score:   # odsječen odgovor: spasi barem ocjenu i razlog
+        reason = re.search(r'"reason"\s*:\s*"([^"]*)', text)
+        return {"score": int(score.group(1)), "reason": reason.group(1) if reason else "", "red_flags": []}
+    raise ValueError(f"nema JSON-a u odgovoru (stop_reason={resp.get('stop_reason')}, "
+                     f"blokovi={[b.get('type') for b in resp.get('content', [])]}, tekst={text[:120]!r})")
 
 
 def score_jobs(jobs: list[Job], profile: str, cfg: dict) -> None:

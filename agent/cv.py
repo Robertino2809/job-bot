@@ -81,9 +81,9 @@ def load_master() -> dict:
 
 def _call_llm(prompt: str, model: str, key: str) -> dict:
     from .scorer import llm_post
-    resp = llm_post({"model": model, "max_tokens": 2500, "messages": [{"role": "user", "content": prompt}]}, key, timeout=120)
-    text = "".join(b.get("text", "") for b in resp.get("content", []))
-    return json.loads(re.search(r"\{.*\}", text, re.S).group(0))
+    resp = llm_post({"model": model, "max_tokens": 4000, "messages": [{"role": "user", "content": prompt}]}, key, timeout=120)
+    from .scorer import parse_json
+    return parse_json(resp)
 
 
 def _clean(text: str) -> str:
