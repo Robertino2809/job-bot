@@ -76,6 +76,15 @@ def load_db() -> dict:
     return _load(JOBS_PATH, {})
 
 
+def reset(db: dict) -> int:
+    """Novi krug: zaboravi oglase na koje se nisi prijavio (prijave i povijest ostaju)."""
+    keep = {k: v for k, v in db.items() if v["status"] not in ("novo", "preskoceno")}
+    removed = len(db) - len(keep)
+    db.clear()
+    db.update(keep)
+    return removed
+
+
 def save_db(db: dict) -> None:
     _save(JOBS_PATH, db)
 
@@ -134,7 +143,24 @@ def status_line(job: dict) -> str:
     return f"\n\n<b>Status: {emoji} {label}</b> ({datetime.fromisoformat(when):%d.%m.})" if when else ""
 
 
-def send_jobs(db: dict, jobs: list[Job], header: str, fmt) -> None:
+def send_document(chat: str, path: str, caption: str = "", reply_to: int | None = None) -> bool:
+    token = os.getenv("TELEGRAM_BOT_TOKEN")
+    if not token:
+        return False
+    data = {"chat_id": chat, "caption": caption[:1000], "parse_mode": "HTML", "disable_notification": True}
+    if reply_to:
+        data["reply_to_message_id"] = reply_to
+    try:
+        with open(path, "rb") as f:
+            r = requests.post(f"https://api.telegram.org/bot{token}/sendDocument",
+                              data=data, files={"document": (os.path.basename(path), f, "application/pdf")}, timeout=60)
+        return r.ok
+    except Exception as e:  # noqa: BLE001
+        log.warning("Slanje PDF-a nije uspjelo: %s", e)
+        return False
+
+
+def send_jobs(db: dict, jobs: list[Job], header: str, fmt, after_each=None) -> None:
     """Zaglavlje + svaki oglas kao zasebna (tiha) poruka s gumbima."""
     chat = os.getenv("TELEGRAM_CHAT_ID")
     if not chat or not os.getenv("TELEGRAM_BOT_TOKEN"):
@@ -155,6 +181,11 @@ def send_jobs(db: dict, jobs: list[Job], header: str, fmt) -> None:
         if res and res.get("ok"):
             db[j.id]["msg_id"] = res["result"]["message_id"]
             db[j.id]["msg_text"] = text
+            if after_each:
+                try:
+                    after_each(chat, j, res["result"]["message_id"])
+                except Exception as e:  # noqa: BLE001
+                    log.warning("Priprema prijave nije uspjela za '%s': %s", j.title, e)
 
 
 def process_updates(db: dict) -> int:

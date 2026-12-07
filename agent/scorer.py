@@ -68,6 +68,8 @@ def _keyword_score(job: Job) -> tuple[int, str]:
     if job.track == "online":
         hits = [k for k in ONLINE_SKILLS if k in text]
         score = min(75, 25 + 7 * len(hits))
+        if re.search(r"croatian|hrvatsk", job.title, re.I):
+            score = max(score, 80)   # posao koji traži baš hrvatski jezik = rijetka prednost
         if re.search(r"german|deutsch|njemačk|french|dutch|italian|spanish", text):
             score = min(score, 20)
         return score, f"Vještine: {', '.join(hits[:6]) or 'slabo'} (bez LLM-a)"
@@ -78,6 +80,24 @@ def _keyword_score(job: Job) -> tuple[int, str]:
     if re.search(r"german|deutsch|njemačk", text):
         score = min(score, 25)
     return max(score, 0), f"Preklapanje stacka: {', '.join(hits[:6]) or 'slabo'} (bez LLM-a)"
+
+
+class LLMError(Exception):
+    def __init__(self, status: int, body: str):
+        super().__init__(f"HTTP {status}: {body}")
+        self.status = status
+
+
+# Ako LLM ne radi, ovdje je razlog; main.py ga stavlja u Telegram poruku.
+LLM_PROBLEM: str = ""
+
+HINTS = {
+    401: "API ključ nije ispravan (provjeri secret ANTHROPIC_API_KEY)",
+    403: "API ključ nema pristup",
+    400: "zahtjev odbijen – najčešće nema kredita na Anthropic računu ili je model krivo naveden",
+    404: "model ne postoji – provjeri llm.model u config.yaml",
+    429: "previše zahtjeva ili je dosegnut limit potrošnje",
+}
 
 
 def _llm_score(job: Job, profile: str, model: str, key: str) -> tuple[int, str, list[str]]:
@@ -91,23 +111,37 @@ def _llm_score(job: Job, profile: str, model: str, key: str) -> tuple[int, str, 
         json={"model": model, "max_tokens": 300, "messages": [{"role": "user", "content": msg}]},
         timeout=60,
     )
-    r.raise_for_status()
+    if not r.ok:
+        raise LLMError(r.status_code, r.text[:300])
     text = "".join(b.get("text", "") for b in r.json().get("content", []))
     data = json.loads(re.search(r"\{.*\}", text, re.S).group(0))
     return int(data["score"]), str(data.get("reason", "")), list(data.get("red_flags", []))
 
 
 def score_jobs(jobs: list[Job], profile: str, cfg: dict) -> None:
-    key = os.getenv("ANTHROPIC_API_KEY")
+    global LLM_PROBLEM
+    key = (os.getenv("ANTHROPIC_API_KEY") or "").strip()
     model = cfg["llm"]["model"]
     bonus = cfg["tier_bonus"]
+    if not key and jobs:
+        LLM_PROBLEM = "ANTHROPIC_API_KEY nije postavljen u GitHub Secrets ovog repoa"
+        log.error("LLM: %s", LLM_PROBLEM)
+    failures = 0
     for i, job in enumerate(jobs):
         base, reason, flags = None, "", []
-        if key and i < cfg["max_llm_jobs"]:
+        if key and i < cfg["max_llm_jobs"] and not LLM_PROBLEM:
             try:
                 base, reason, flags = _llm_score(job, profile, model, key)
+            except LLMError as e:
+                log.error("LLM greška: %s", e)
+                if e.status != 429 and 400 <= e.status < 500:
+                    LLM_PROBLEM = f"{HINTS.get(e.status, 'greška API-ja')} ({e})"[:300]
+                failures += 1
             except Exception as e:  # noqa: BLE001
                 log.warning("LLM nije uspio za '%s': %s", job.title, e)
+                failures += 1
+            if failures >= 5 and not LLM_PROBLEM:
+                LLM_PROBLEM = "5 neuspjelih poziva zaredom – pogledaj log koraka 'Pokreni agenta'"
         if base is None:
             base, reason = _keyword_score(job)
         job.score = max(0, min(100, base + bonus.get(job.tier, 0)))
