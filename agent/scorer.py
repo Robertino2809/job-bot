@@ -96,8 +96,36 @@ HINTS = {
     403: "API ključ nema pristup",
     400: "zahtjev odbijen – najčešće nema kredita na Anthropic računu ili je model krivo naveden",
     404: "model ne postoji – provjeri llm.model u config.yaml",
-    429: "previše zahtjeva ili je dosegnut limit potrošnje",
+    429: "limit zahtjeva ili dosegnut mjesečni limit potrošnje (provjeri Limits u Anthropic konzoli)",
+    529: "Anthropic API je preopterećen, pokušat će ponovno idući put",
 }
+
+
+_last_call = [0.0]
+
+
+def llm_post(payload: dict, key: str, timeout: int = 90) -> dict:
+    """Poziv Anthropic API-ja s razmakom između poziva i ponovnim pokušajima za 429/5xx."""
+    import time
+    for attempt in range(4):
+        wait = 1.3 - (time.time() - _last_call[0])   # ~45 poziva/min, ispod limita novih računa
+        if wait > 0:
+            time.sleep(wait)
+        _last_call[0] = time.time()
+        r = requests.post(
+            "https://api.anthropic.com/v1/messages",
+            headers={"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
+            json=payload, timeout=timeout,
+        )
+        if r.ok:
+            return r.json()
+        if (r.status_code == 429 or r.status_code >= 500) and attempt < 3:
+            retry_after = r.headers.get("retry-after")
+            time.sleep(min(float(retry_after), 60) if retry_after and retry_after.replace(".", "").isdigit()
+                       else 5 * (2 ** attempt))
+            continue
+        raise LLMError(r.status_code, r.text[:300])
+    raise LLMError(0, "nepoznata greška")
 
 
 def _llm_score(job: Job, profile: str, model: str, key: str) -> tuple[int, str, list[str]]:
@@ -105,15 +133,8 @@ def _llm_score(job: Job, profile: str, model: str, key: str) -> tuple[int, str, 
     msg = PROMPT.format(profile=profile, track_desc=desc, track_rules=rules, title=job.title, company=job.company,
                         location=job.location or "nije navedeno", source=job.source,
                         description=job.description[:2500])
-    r = requests.post(
-        "https://api.anthropic.com/v1/messages",
-        headers={"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
-        json={"model": model, "max_tokens": 300, "messages": [{"role": "user", "content": msg}]},
-        timeout=60,
-    )
-    if not r.ok:
-        raise LLMError(r.status_code, r.text[:300])
-    text = "".join(b.get("text", "") for b in r.json().get("content", []))
+    resp = llm_post({"model": model, "max_tokens": 300, "messages": [{"role": "user", "content": msg}]}, key)
+    text = "".join(b.get("text", "") for b in resp.get("content", []))
     data = json.loads(re.search(r"\{.*\}", text, re.S).group(0))
     return int(data["score"]), str(data.get("reason", "")), list(data.get("red_flags", []))
 
@@ -126,22 +147,25 @@ def score_jobs(jobs: list[Job], profile: str, cfg: dict) -> None:
     if not key and jobs:
         LLM_PROBLEM = "ANTHROPIC_API_KEY nije postavljen u GitHub Secrets ovog repoa"
         log.error("LLM: %s", LLM_PROBLEM)
-    failures = 0
+    failures, last_err = 0, ""
     for i, job in enumerate(jobs):
         base, reason, flags = None, "", []
         if key and i < cfg["max_llm_jobs"] and not LLM_PROBLEM:
             try:
                 base, reason, flags = _llm_score(job, profile, model, key)
+                failures = 0
             except LLMError as e:
                 log.error("LLM greška: %s", e)
+                last_err = f"{HINTS.get(e.status, 'greška API-ja')} ({e})"
                 if e.status != 429 and 400 <= e.status < 500:
                     LLM_PROBLEM = f"{HINTS.get(e.status, 'greška API-ja')} ({e})"[:300]
                 failures += 1
             except Exception as e:  # noqa: BLE001
                 log.warning("LLM nije uspio za '%s': %s", job.title, e)
+                last_err = f"{type(e).__name__}: {e}"
                 failures += 1
             if failures >= 5 and not LLM_PROBLEM:
-                LLM_PROBLEM = "5 neuspjelih poziva zaredom – pogledaj log koraka 'Pokreni agenta'"
+                LLM_PROBLEM = f"5 neuspjelih poziva zaredom. Zadnja greška: {last_err}"[:350]
         if base is None:
             base, reason = _keyword_score(job)
         job.score = max(0, min(100, base + bonus.get(job.tier, 0)))

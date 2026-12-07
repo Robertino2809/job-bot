@@ -80,15 +80,9 @@ def load_master() -> dict:
 
 
 def _call_llm(prompt: str, model: str, key: str) -> dict:
-    r = requests.post(
-        "https://api.anthropic.com/v1/messages",
-        headers={"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
-        json={"model": model, "max_tokens": 2500, "messages": [{"role": "user", "content": prompt}]},
-        timeout=120,
-    )
-    if not r.ok:
-        raise RuntimeError(f"HTTP {r.status_code}: {r.text[:200]}")
-    text = "".join(b.get("text", "") for b in r.json().get("content", []))
+    from .scorer import llm_post
+    resp = llm_post({"model": model, "max_tokens": 2500, "messages": [{"role": "user", "content": prompt}]}, key, timeout=120)
+    text = "".join(b.get("text", "") for b in resp.get("content", []))
     return json.loads(re.search(r"\{.*\}", text, re.S).group(0))
 
 
