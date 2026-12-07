@@ -1,6 +1,6 @@
 # 📊 Job Agent – dashboard
 
-_Osvježeno: 07.12.2026. 10:25 (UTC)_
+_Osvježeno: 07.12.2026. 12:09 (UTC)_
 
 | Pronađeno | Prijavljeno | Javili su se | Intervjui | Ponude | Odbijeno |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -34,10 +34,10 @@ Koji izvori ti stvarno donose odgovore – tamo ulaži vrijeme.
 | Izvor | Poslano | Prijavljeno | Javili su se | Stopa odgovora |
 |---|:-:|:-:|:-:|:-:|
 | Himalayas | 13 | 0 | 0 | – |
-| Remotive | 1 | 0 | 0 | – |
-| We Work Remotely | 0 | 0 | 0 | – |
+| Jobicy | 1 | 0 | 0 | – |
+| Remotive | 0 | 0 | 0 | – |
 | HN Who is hiring | 0 | 0 | 0 | – |
-| Jobicy | 0 | 0 | 0 | – |
+| We Work Remotely | 0 | 0 | 0 | – |
 | RemoteOK | 0 | 0 | 0 | – |
 
 ## Aktivne prijave
