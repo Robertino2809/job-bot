@@ -15,7 +15,7 @@ role_patterns:
   - "typescript"
   - "javascript\\s+(developer|engineer)"
   - "product\\s+engineer"
-  - "data\\s+engineer|etl|analytics\\s+engineer"
+  - "data\\s+engineer|\\betl\\b|analytics\\s+engineer"
   - "programer"
   - "razvojni\\s+in[zž]enjer\\s+softvera"
   - "developer"
@@ -23,6 +23,8 @@ role_patterns:
 # Oglasi čiji naslov sadrži nešto od ovoga odmah se odbacuju.
 # Dopiši tehnologije/vrste poslova koje ne želiš (npr. "php", "wordpress", "\\.net", "java\\b").
 exclude_title_patterns:
+  - "devops|dev ops|\\bsre\\b|site reliability|platform engineer|infrastructure|cloud engineer|security|cyber|penetration"
+  - "data scientist|machine learning|\\bml\\b|\\bai engineer|research|blockchain|solidity|web3|crypto"
   - "cnc"
   - "operater"
   - "support"
@@ -40,12 +42,37 @@ exclude_title_patterns:
   - "php|laravel|symfony|wordpress|magento|drupal|\\.net\\b|\\bnet\\b|c#|\\bjava\\b|golang|\\bgo\\b|ruby|rails|scala|c\\+\\+|rust"
   - "fanuc|plc|scada|cnc|automation engineer"
 
+# ─── SENIORNOST (vrijedi za oba traga) ───────────────────────────────────────
+# Naslovi s ovim pojmovima se odbacuju.
+seniority_exclude_patterns:
+  - "senior|\\bsr\\.?\\b|\\bstaff\\b|principal|\\blead\\b|team lead|tech lead|head of|director|\\bvp\\b|chief"
+  - "unpaid|volunteer|equity only|commission only|non-eu"
+  - "manager|menad[zž]er|voditelj|rukovoditelj|\\bIII\\b|\\bIV\\b|specialist ii|architect"
+# Odbaci oglas ako opis traži ovoliko ili više godina iskustva (npr. "5+ years", "3-5 years" se gleda kao 3).
+max_years_required: 4
+
 # ─── DRUGI TRAG: ostali online poslovi ───────────────────────────────────────
 # Sve što nije developerski posao, ali se radi od kuće (remote) i smije se raditi iz Hrvatske.
 # Onsite ne-developerski poslovi se NE uzimaju.
 online_track: true
 # Naslovi koje u online tragu odmah odbacuješ.
+# Online trag uzima SAMO naslove koji odgovaraju ovim ulogama (dizajn, video i poslovi
+# za koje treba opće informatičko znanje, bez specifičnog iskustva u struci).
+online_include_patterns:
+  - "graphic|grafi[cč]k|visual designer|brand designer|web designer|ui designer|ux designer|ui/ux|product designer|dizajner"
+  - "motion|video|editor|montaž|videograf|youtube|thumbnail|content creator|ugc"
+  - "customer (support|service|success|care|experience)|support (agent|specialist|representative|associate|advocate)"
+  - "help ?desk|service desk|it support|technical support|tech support|desktop support|korisni[cč]k|podr[sš]k"
+  - "data entry|unos podataka|virtual assistant|admin(istrative)? assistant|office assistant|operations assistant|administrativ"
+  - "ai (trainer|tutor|rater|evaluator|data)|annotat|label(l)?ing|data label|rater|evaluator|search quality|content moderat|moderator|transcri"
+  - "(manual|app|game|software|website|usability) test|tester"
+# Naslovi koje u online tragu odmah odbacuješ.
 online_exclude_title_patterns:
+  - "instructional|teacher|tutor of|nastavnik|profesor"
+  - "interpreter|translator|tuma[cč]|penetration|security"
+  - "^(?!.*croatian).*(language specialist|language alignment|language expert)"   # AI trainer za tuđe jezike
+  # poslovi koji traže jezik koji ne govoriš
+  - "spanish|german|french|italian|portuguese|dutch|polish|swedish|danish|norwegian|finnish|japanese|korean|mandarin|cantonese|chinese|arabic|turkish|russian|hebrew|hindi|greek|czech|hungarian|romanian|bulgarian|vietnamese|thai|indonesian|tagalog"
   - "anket"                       # telefonsko anketiranje, anketar/ka
   - "\\bcati\\b|telefonsk\\w* istra[zž]iv"
   - "deutsch|kundenbe|sachbearbeit|\\(d/m/w\\)|\\(m/w/d\\)|\\(w/m/d\\)"   # poslovi na njemačkom
@@ -71,12 +98,15 @@ tier_bonus:
 max_llm_jobs: 120
 # Minimalna konačna ocjena da bi oglas došao na Telegram (po tragu)
 min_score_to_notify:
-  dev: 60
-  online: 60
+  dev: 70
+  online: 70
 # Koliko najviše oglasa po tragu u jednoj obavijesti
 max_notify:
-  dev: 12
-  online: 10
+  dev: 8
+  online: 6
+
+# Uz svaki poslani oglas napravi CV prilagođen oglasu (PDF) i nacrt pisma
+tailored_cv: true
 
 llm:
   provider: anthropic

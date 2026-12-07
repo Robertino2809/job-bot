@@ -15,8 +15,11 @@ from datetime import date, datetime
 
 import yaml
 
-from agent import notify, state, tracker
+import html as _html
+
+from agent import cv, notify, state, tracker
 from agent.filters import compile_any, prefilter
+from agent import scorer
 from agent.scorer import score_jobs
 from agent.sources import croatia, hn, remote_boards
 
@@ -63,8 +66,11 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--no-llm", action="store_true")
+    ap.add_argument("--reset", action="store_true", help="novi krug: zaboravi viđene oglase")
     args = ap.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
+    for noisy in ("fontTools", "weasyprint"):
+        logging.getLogger(noisy).setLevel(logging.WARNING)
     if args.no_llm:
         os.environ.pop("ANTHROPIC_API_KEY", None)
 
@@ -75,6 +81,10 @@ def main() -> None:
 
     st = state.load()
     db = tracker.load_db()
+    if args.reset:
+        removed = tracker.reset(db)
+        st = {"ids": {}, "urls": {}}
+        logging.info("RESET: zaboravljeno %d oglasa bez prijave, viđeni oglasi obrisani", removed)
     if not args.dry_run:
         tracker.process_updates(db)   # klikovi na gumbe i naredbe od zadnjeg pokretanja
     jobs = collect(cfg, set(st["urls"]))
@@ -100,6 +110,9 @@ def main() -> None:
         top += picked[: cfg["max_notify"][track]]
 
     header = f"Novi oglasi · {datetime.now():%d.%m.%Y. %H:%M} · {len(top)} od {len(fresh)} novih"
+    if scorer.LLM_PROBLEM:
+        header += f"\n⚠️ AI ocjenjivanje NE RADI: {scorer.LLM_PROBLEM}"
+        logging.error("AI ocjenjivanje ne radi: %s", scorer.LLM_PROBLEM)
     notify.write_digest(fresh, os.path.join(ROOT, "data", "last_run.md"), header)
 
     top_ids = {j.id for j in top}
@@ -112,8 +125,25 @@ def main() -> None:
             print(f"{j.final_score:3d} {j.track:6s} [{j.tier:15s}] {j.title[:60]:60s} | {j.company[:25]:25s} | {j.source}")
         return
 
+    def attach_application(chat, job, msg_id):
+        """Uz svaki oglas: CV prilagođen oglasu (PDF) + nacrt pisma za kopiranje."""
+        if not cfg.get("tailored_cv", True) or scorer.LLM_PROBLEM:
+            return  # bez AI-ja nema prilagodbe, a isti CV 14 puta je samo smeće u chatu
+        path, letter, subject, tailored = cv.prepare(job, cfg["llm"]["model"])
+        if not tailored:
+            return
+        tracker.send_document(chat, path, "📄 CV prilagođen ovom oglasu", reply_to=msg_id)
+        if letter:
+            text = (f"✉️ <b>Pismo / mail</b> (dodirni tekst za kopiranje)\n"
+                    f"<b>Predmet:</b> <code>{_html.escape(subject or job.title)}</code>\n\n"
+                    f"<pre>{_html.escape(letter)}\n\nRobertino Puhanić\nrobertinopuhanic2809@gmail.com\nrobertinopuhanic.dev</pre>")
+            tracker._tg("sendMessage", chat_id=chat, text=text[:4000], parse_mode="HTML",
+                        reply_to_message_id=msg_id, disable_notification=True)
+
     if top:
-        tracker.send_jobs(db, top, header, notify._fmt)
+        tracker.send_jobs(db, top, header, notify._fmt, after_each=attach_application)
+    elif scorer.LLM_PROBLEM:
+        tracker._tg("sendMessage", chat_id=os.getenv("TELEGRAM_CHAT_ID"), text=header)
     # ponedjeljkom ujutro tjedni sažetak
     now_utc = datetime.utcnow()
     if now_utc.weekday() == 0 and now_utc.hour < 7:
