@@ -1599,5 +1599,31 @@
   "notified": false,
   "status": "novo",
   "history": []
+ },
+ "eefea75900efdc5f": {
+  "title": "Frontend Software Development Engineer JavaScript Vue.JS",
+  "company": "Eastwood & Cleef, LLC",
+  "url": "https://himalayas.app/companies/eastwood-cleef-llc/jobs/frontend-software-development-engineer-javascript-vue-js?utm_source=api",
+  "source": "Himalayas",
+  "track": "dev",
+  "tier": "remote_eligible",
+  "score": 45,
+  "found": "2026-12-07",
+  "notified": false,
+  "status": "novo",
+  "history": []
+ },
+ "29b8bec8fa3e80a9": {
+  "title": "AI Drama Video Editor - $2.5K–$3K/mo Base + % of Ad Spend + Uncapped Bonuses (Full-Time, Remote)",
+  "company": "Lunavia",
+  "url": "https://weworkremotely.com/remote-jobs/lunavia-ai-drama-video-editor-2-5k-3k-mo-base-of-ad-spend-uncapped?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+  "source": "We Work Remotely",
+  "track": "online",
+  "tier": "remote_eligible",
+  "score": 25,
+  "found": "2026-12-07",
+  "notified": false,
+  "status": "novo",
+  "history": []
  }
 }

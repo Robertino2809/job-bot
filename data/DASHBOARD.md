@@ -1,13 +1,13 @@
 # 📊 Job Agent – dashboard
 
-_Osvježeno: 07.12.2026. 12:09 (UTC)_
+_Osvježeno: 07.12.2026. 14:58 (UTC)_
 
 | Pronađeno | Prijavljeno | Javili su se | Intervjui | Ponude | Odbijeno |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | **14** | **0** | **0** | **0** | **0** | 0 |
 | +14 ovaj tjedan | +0 ovaj tjedan | – prijava | – prijava | | |
 
-Agent je ukupno ocijenio **121** novih oglasa; na Telegram je poslao one iznad praga. Označeno kao „ne zanima”: 0.
+Agent je ukupno ocijenio **123** novih oglasa; na Telegram je poslao one iznad praga. Označeno kao „ne zanima”: 0.
 
 ## Tjedni pregled
 
