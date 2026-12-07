@@ -1,1 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  @page { size: A4; margin: 11mm 13mm 10mm 13mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Inter", "DejaVu Sans", Arial, sans-serif; font-size: 8.8pt; line-height: 1.34; color: #1d1d1f; margin: 0; }
+  h1 { font-size: 21pt; font-weight: 700; letter-spacing: -0.3pt; margin: 0; }
+  .headline { font-size: 10.5pt; color: #3a3a3c; margin: 2pt 0 5pt; font-weight: 500; }
+  .contact { font-size: 8.3pt; color: #555; }
+  .contact span + span::before { content: "  ·  "; color: #aaa; }
+  h2 { font-size: 8.6pt; text-transform: uppercase; letter-spacing: 1.1pt; color: #0a5c9e; margin: 9pt 0 3.5pt;
+       padding-bottom: 2pt; border-bottom: 0.6pt solid #d0d7de; font-weight: 700; }
+  .summary { margin: 0; }
+  .item { margin-bottom: 6.5pt; page-break-inside: avoid; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; }
+  .title { font-weight: 650; font-size: 9.6pt; }
+  .meta { color: #666; font-size: 8.3pt; white-space: nowrap; padding-left: 8pt; }
+  .stack { color: #0a5c9e; font-size: 8.1pt; margin: 0.5pt 0 1.5pt; }
+  ul { margin: 0; padding-left: 11pt; }
+  li { margin: 0.8pt 0; }
+  .skills div { margin: 1.2pt 0; }
+  .skills b { font-weight: 650; }
+  .two { display: flex; gap: 18pt; }
+  .two > div { flex: 1; }
+  .small { font-size: 8.6pt; }
+</style>
+</head>
+<body>
+  <h1>{{ cv.name }}</h1>
+  <div class="headline">{{ cv.headline }}</div>
+  <div class="contact">
+    <span>{{ cv.email }}</span><span>{{ cv.portfolio }}</span><span>{{ cv.location }}</span>
+    <span>{{ cv.linkedin }}</span><span>{{ cv.github }}</span>
+  </div>
 
+  <h2>{{ L.summary }}</h2>
+  <p class="summary">{{ cv.summary }}</p>
+
+  <h2>{{ L.experience }}</h2>
+  {% for e in cv.experience %}
+  <div class="item">
+    <div class="row"><div class="title">{{ e.title }} | {{ e.company }}</div><div class="meta">{{ e.dates }}</div></div>
+    <div class="stack">{{ e.stack }}</div>
+    <ul>{% for b in e.bullets %}<li>{{ b }}</li>{% endfor %}</ul>
+  </div>
+  {% endfor %}
+
+  {% if cv.projects %}
+  <h2>{{ L.projects }}</h2>
+  {% for p in cv.projects %}
+  <div class="item">
+    <div class="row"><div class="title">{{ p.title }}</div><div class="meta">{{ p.meta }}</div></div>
+    <div class="stack">{{ p.stack }}</div>
+    <ul>{% for b in p.bullets %}<li>{{ b }}</li>{% endfor %}</ul>
+  </div>
+  {% endfor %}
+  {% endif %}
+
+  <h2>{{ L.skills }}</h2>
+  <div class="skills">
+    {% for group, items in cv.skills %}<div><b>{{ group }}:</b> {{ items | join(", ") }}</div>{% endfor %}
+  </div>
+
+  <div class="two">
+    <div>
+      <h2>{{ L.education }}</h2>
+      {% for ed in cv.education %}<div class="small" style="margin-bottom:3pt">{{ ed }}</div>{% endfor %}
+    </div>
+    <div>
+      <h2>{{ L.languages }}</h2>
+      <div class="small">{{ cv.languages }}</div>
+      {% if cv.awards %}<h2>{{ L.awards }}</h2>
+      {% for a in cv.awards %}<div class="small">{{ a }}</div>{% endfor %}{% endif %}
+    </div>
+  </div>
+</body>
+</html>

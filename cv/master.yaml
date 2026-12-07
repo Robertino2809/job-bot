@@ -1,0 +1,112 @@
+# MASTER CV – jedini izvor činjenica za prilagođene životopise.
+# AI smije birati, preslagivati i preformulirati stavke odavde, ali NE smije dodati ništa čega ovdje nema.
+# Kad dobiješ novo iskustvo ili vještinu, dopiši ovdje.
+
+name: Robertino Puhanić
+email: robertinopuhanic2809@gmail.com
+portfolio: robertinopuhanic.dev
+location: Slatina, Croatia
+linkedin: linkedin.com/in/robertino-puhanic/
+github: github.com/Robertino2809
+
+headlines:
+  dev: "Full Stack Developer · React | Next.js | TypeScript | Python | Django"
+  design: "Graphic Designer & Video Editor · Web Developer"
+  general: "Full Stack Developer · Tech-savvy, design & video background"
+
+summary_facts:
+  - "Full stack developer with 2+ years of experience"
+  - "Finishing a Master's in Informatics (expected 2027)"
+  - "Works mainly with React, Next.js, TypeScript and Python/Django, alongside PostgreSQL, Neo4j and Supabase"
+  - "Spent a year as lead developer on a full-time product team at Peoplet.io"
+  - "Built Traqr, a trading journal SaaS, designed, built and launched solo"
+  - "Graphic design background since 2018 (family design studio)"
+  - "Video editing and wedding videography experience in a family photo/video business"
+  - "Croatian native, fluent English"
+
+experience:
+  - id: peoplet
+    title: Full Stack Developer
+    company: Peoplet.io
+    dates: May 2025 – May 2026
+    stack: Next.js, React, TypeScript, Tailwind CSS, Python, Django, Neo4j, PostgreSQL
+    bullets:
+      p1: "As lead developer, set up the application's architecture from the database to the first lines of code."
+      p2: "Implemented the Louvain community detection algorithm over Neo4j graph data to automatically group users and projects into communities."
+      p3: "Built core features of a graph-based platform that maps relationships between people, projects and ideas."
+      p4: "Designed a hybrid data model: PostgreSQL for core application data and Neo4j for relationships."
+      p5: "Built an interactive force-directed network visualization (react-force-graph) for exploring connections in real time."
+      p6: "Developed REST APIs with Django REST Framework for complex network queries and data processing."
+      p7: "Redesigned the company website in Figma and rebuilt it in Next.js with a full SEO setup: SSR/SSG, dynamic metadata, structured data, sitemap and Core Web Vitals optimization."
+      p8: "Worked remotely in a product team, tracking work in JIRA."
+  - id: freelance
+    title: Freelance Web Developer & Designer (RP Design)
+    company: Self-employed
+    dates: Jun 2024 – Today
+    stack: Next.js, React, Tailwind CSS, MongoDB, PostgreSQL, Figma
+    bullets:
+      f1: "Built an e-commerce web shop with Stripe payments, a product catalog with filtering and search, and an admin dashboard for products and orders."
+      f2: "Deliver websites and web apps for small business clients end-to-end, from design to deployment."
+      f3: "Designed and built client websites with a focus on technical SEO, performance and mobile-first design."
+      f4: "Subcontract web development work for UK digital agencies."
+  - id: videoalfa
+    title: Video Editor & Graphic Designer (part-time)
+    company: Video Alfa (family photo/video studio)
+    dates: 2018 – Today
+    stack: Photoshop, Illustrator, Canva, CapCut
+    bullets:
+      v1: "Graphic design for the family studio since 2018."   # PROVJERI: dopiši što si konkretno radio (tisak, društvene mreže, branding...)
+      v2: "Edit wedding and event videos and work as a videographer at weekend events."   # PROVJERI
+      v3: "Maintain the studio website and its SEO."
+  - id: prvca
+    title: Web Shop Administrator (internship)
+    company: Prvča
+    dates: University internship
+    stack: E-commerce, SEO
+    bullets:
+      w1: "Added and maintained products in the web shop and handled product-level SEO."
+
+projects:
+  - id: traqr
+    title: Traqr | Trading Journal & Portfolio Analytics SaaS
+    meta: 2026 | traqr-app.com
+    stack: Next.js, React, TypeScript, Tailwind CSS, Supabase, PostgreSQL, Recharts, Stripe
+    bullets:
+      t1: "Designed and built solo a live SaaS for logging spot and futures trades with risk metrics (stop loss, take profit, leverage)."
+      t2: "Implemented Stripe subscriptions (trial, Starter, Pro) with checkout sessions, customer portal and webhook-driven plan synchronization."
+      t3: "Built server-side plan enforcement and feature gating: trade limits, portfolio caps and Pro-only features such as CSV import and advanced analytics."
+      t4: "Built a multi-asset portfolio tracker with live prices from CoinMarketCap and Yahoo Finance APIs and multi-currency FX conversion."
+      t5: "Designed an analytics dashboard with cumulative P&L, activity heatmap, allocation charts and price alerts."
+  - id: voting
+    title: Distributed Blockchain Voting System
+    meta: 2026 | github.com/Robertino2809/blockchain-voting-system
+    stack: Python, FastAPI, httpx, Docker, pytest
+    bullets:
+      b1: "Implemented the Raft consensus algorithm from scratch in Python (leader election, log replication with consistency checks), without external Raft libraries."
+      b2: "Built a peer-to-peer blockchain with proof-of-work mining, replicated across a 3-node cluster that keeps working when a node fails and re-syncs nodes that rejoin."
+      b3: "Covered with 9 integration tests (leader election, double-voting prevention, mining, chain integrity) and a Docker Compose setup for the whole cluster."
+  - id: jobagent
+    title: AI Job Search Agent
+    meta: 2026 | Python, Claude API, GitHub Actions, Telegram Bot API
+    stack: Python, Claude API, GitHub Actions, Telegram Bot API
+    bullets:
+      j1: "Built an agent that collects job listings from 9 sources (public APIs, RSS, sitemaps), filters them and scores each against my profile with an LLM."
+      j2: "Delivers matches to Telegram with inline status buttons and keeps an application dashboard with per-source response rates."
+
+skills:
+  Programming languages: [JavaScript, TypeScript, Python, SQL]
+  Backend & APIs: [Django, Django REST Framework, FastAPI, REST APIs, JWT auth, Webhooks, Stripe]
+  Frontend: [React, Next.js, React Native, Tailwind CSS, HTML, CSS]
+  Databases: [PostgreSQL, Neo4j, Supabase, MongoDB, MySQL]
+  Tools: [Git, GitHub, GitHub Actions, Docker, AWS, JIRA, Claude Code, Codex]
+  Design & Video: [Figma, Adobe Photoshop, Adobe Illustrator, Canva, CapCut, Video editing]   # dopiši Premiere Pro / Lightroom ako ih koristiš
+  Other: [Technical SEO, E-commerce administration, Remote work, Customer communication]
+
+education:
+  - "Master's Degree in Informatics | Juraj Dobrila University of Pula | 10/2025 – exp. 2027"
+  - "Bachelor's Degree in Informatics (professional) | Josip Juraj Strossmayer University of Osijek | 10/2021 – 09/2024"
+
+languages: "Croatian (native) | English (fluent)"
+
+awards:
+  - "National gold medal, Ecotrophelia Croatia"
