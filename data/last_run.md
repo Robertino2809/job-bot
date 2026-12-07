@@ -1,5 +1,5 @@
-# Novi oglasi · 07.12.2026. 10:17 · 14 od 121 novih
-⚠️ AI ocjenjivanje NE RADI: 5 neuspjelih poziva zaredom – pogledaj log koraka 'Pokreni agenta'
+# Novi oglasi · 07.12.2026. 10:25 · 14 od 121 novih
+⚠️ AI ocjenjivanje NE RADI: 5 neuspjelih poziva zaredom. Zadnja greška: AttributeError: 'NoneType' object has no attribute 'group'
 
 # 💻 Developer
 
