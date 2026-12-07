@@ -190,20 +190,31 @@ def send_jobs(db: dict, jobs: list[Job], header: str, fmt, after_each=None) -> N
 
 def process_updates(db: dict) -> int:
     """Pokupi klikove na gumbe i naredbe od zadnjeg pokretanja."""
-    chat = str(os.getenv("TELEGRAM_CHAT_ID") or "")
+    chat = str(os.getenv("TELEGRAM_CHAT_ID") or "").strip()
     if not chat or not os.getenv("TELEGRAM_BOT_TOKEN"):
         return 0
     meta = _load(META_PATH, {"offset": 0})
     res = _tg("getUpdates", offset=meta["offset"], timeout=0,
               allowed_updates=["message", "callback_query"])
+    # dijagnostika: sprema se u data/tracker_meta.json da se vidi što je Telegram vratio
+    diag = {"vrijeme": datetime.now().isoformat(timespec="minutes"),
+            "ok": bool(res and res.get("ok")),
+            "greska": (res or {}).get("description") if res else "nema odgovora od Telegrama",
+            "primljeno": len((res or {}).get("result", [])), "klikova": 0, "naredbi": 0,
+            "preskoceno_drugi_chat": 0, "preskoceno_nepoznat_oglas": 0}
+    if not diag["ok"]:
+        log.error("Telegram getUpdates nije uspio: %s", diag["greska"])
     changed = 0
     for upd in (res or {}).get("result", []):
         meta["offset"] = upd["update_id"] + 1
         if cq := upd.get("callback_query"):
-            if str(cq.get("message", {}).get("chat", {}).get("id")) != chat:
+            diag["klikova"] += 1
+            if str(cq.get("message", {}).get("chat", {}).get("id")).strip() != chat:
+                diag["preskoceno_drugi_chat"] += 1
                 continue
             m = re.fullmatch(r"st:(\w):(\w+)", cq.get("data", ""))
             if not m or m.group(2) not in db:
+                diag["preskoceno_nepoznat_oglas"] += 1
                 continue
             code, jid = m.groups()
             job = db[jid]
@@ -222,9 +233,13 @@ def process_updates(db: dict) -> int:
                 _refresh_message(chat, jid, job)
             _tg("answerCallbackQuery", callback_query_id=cq["id"], text=f"{STATUS[job['status']][1]} {STATUS[job['status']][0]}")
         elif msg := upd.get("message"):
-            if str(msg.get("chat", {}).get("id")) != chat:
+            diag["naredbi"] += 1
+            if str(msg.get("chat", {}).get("id")).strip() != chat:
+                diag["preskoceno_drugi_chat"] += 1
                 continue
             changed += _handle_command(db, chat, (msg.get("text") or "").strip())
+    meta["zadnja_provjera"] = diag
+    log.info("Telegram: %s", diag)
     _save(META_PATH, meta)
     if changed:
         log.info("Telegram: %d promjena statusa/naredbi", changed)
