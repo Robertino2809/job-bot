@@ -2,12 +2,16 @@ name: Job Agent
 
 on:
   schedule:
-    # svaka 3 sata od 6:43 do 21:43 po hrvatskom zimskom vremenu (cron je u UTC-u)
     - cron: "43 5-20/3 * * *"
-  workflow_dispatch: {}   # ručno pokretanje iz kartice Actions
+  workflow_dispatch:
+    inputs:
+      reset:
+        description: "Novi krug: zaboravi sve viđene oglase (prijave ostaju)"
+        type: boolean
+        default: false
 
 permissions:
-  contents: write         # da agent može spremiti data/seen.json natrag u repo
+  contents: write
 
 concurrency:
   group: job-agent
@@ -25,6 +29,9 @@ jobs:
           python-version: "3.12"
           cache: pip
 
+      - name: Sistemske biblioteke za PDF
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq libpango-1.0-0 libpangoft2-1.0-0 fonts-dejavu-core && (sudo apt-get install -y -qq fonts-inter || true)
+
       - run: pip install -r requirements.txt
 
       - name: Pokreni agenta
@@ -33,7 +40,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           HIMALAYAS_API_KEY: ${{ secrets.HIMALAYAS_API_KEY }}
-        run: python main.py
+        run: python main.py ${{ inputs.reset && '--reset' || '' }}
 
       - name: Spremi stanje
         run: |
