@@ -1,57 +1,92 @@
-# Novi oglasi · 08.12.2026. 00:48 · 2 od 7 novih
+# Novi oglasi · 08.12.2026. 17:12 · 3 od 12 novih
 
 # 💻 Developer
 
-## 0 · [Software Engineer](https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680)
-BHG Financial · ❔ Remote (nejasno za HR) · RemoteOK  
-Lokacija: Remote (Remote, Florida)  
-Oglas je vezan uz Floridu (SAD), a traži C#, ASP.NET Core i Azure, što kandidat nema, pa se kandidat iz Hrvatske vjerojatno ne može javiti.
+## 82 · [Web Developer](https://jobicy.com/jobs/159606-web-developer)
+Canonical · 🌍 Remote · Jobicy  
+Lokacija: Remote (EMEA) – otvoreno za HR  
+Frontend web developer uloga s TypeScriptom, Reactom/Next.js iskustvom i SEO znanjem dobro odgovara kandidatu, a remote EMEA pozicija je dostupna iz Hrvatske.
 
-⚠️ Remote samo za Floridu/SAD, kandidat iz Hrvatske se vjerojatno ne može javiti; Traži C#, ASP.NET Core, SQL Server i Azure, koje kandidat nema u profilu; Stack je većinom .NET, a kandidat je full stack s JavaScript/TypeScript i Python/Django fokusom; Opis je nepotpun i ima greške u kodiranju teksta
+⚠️ Uloga je više frontend nego full stack; Nema jasno navedenih godina iskustva; Traži SCSS i iskustvo s pristupačnošću (accessibility), što kandidat nije eksplicitno naveo; Traži duboko poznavanje performansi složenih sučelja; Opis oglasa je djelomično odrezan, pa nisu vidljivi svi zahtjevi
+
+## 82 · [Software Developer in Observability](https://jobicy.com/jobs/159583-software-developer-in-observability)
+Canonical · 🌍 Remote · Jobicy  
+Lokacija: Remote (EMEA,  Canada,  USA) – otvoreno za HR  
+Junior remote pozicija u EMEA s Python fokusom dobro odgovara kandidatovom backend iskustvu i engleskom jeziku, ali uloga je infrastrukturno orijentirana i traži Go te Kubernetes/Linux znanje koje nije u profilu.
+
+⚠️ Traži Go ("Python and/or Go"), kandidat ga ne navodi; Kubernetes i Linux nisu u profilu kandidata; Observability/infrastrukturni fokus, nije čisti full stack ili web razvoj; Opis oglasa je odrezan, zahtjevi nisu u potpunosti vidljivi; Putovanja 2 do 4 tjedna godišnje za događaje
+
+## 65 · [Developer Advocate](https://jobicy.com/jobs/164670-developer-advocate-3)
+Elevenlabs · 🌍 Remote · Jobicy  
+Lokacija: Remote (Europe,  USA) – otvoreno za HR  
+Remote poziv iz Hrvatske i developer-facing uloga dobro odgovaraju, ali DevRel traži jače komunikacijske vještine i često više iskustva nego što kandidat ima, a oglas je nepotpun.
+
+⚠️ Nedostaje eksplicitno traženo iskustvo i stack u dostupnom dijelu oglasa; DevRel uloga često traži javne nastupe, sadržaj i putovanja, a ne samo kodiranje; Oglas je odrezan pri kraju, pa nije jasno koji su zahtjevi i lokacijski uvjeti
+
+## 55 · [Software Engineer - OpenStack](https://jobicy.com/jobs/159590-software-engineer-openstack)
+Canonical · 🌍 Remote · Jobicy  
+Lokacija: Remote (EMEA,  LATAM,  Canada,  USA) – otvoreno za HR  
+Remote iz EMEA uključuje Hrvatsku i traži Python, ali je fokus na OpenStack/Ceph infrastrukturi i distribuiranim sustavima, a ne na full stack ili web backend, što je slabo poklapanje s profilom.
+
+⚠️ Nema OpenStack, Ceph ni Linux infrastrukturnog iskustva u profilu; Uloga je infrastrukturna (charms, bare metal), a ne full stack ili web backend; Očekuje se međunarodno putovanje 2-4 tjedna godišnje; Nisu navedene godine iskustva, pa razina nije jasna
+
+## 50 · [Software Engineer, Ceph & Distributed Storage](https://jobicy.com/jobs/159587-software-engineer-ceph-distributed-storage-2)
+Canonical · 🌍 Remote · Jobicy  
+Lokacija: Remote (EMEA,  LATAM,  Canada,  USA) – otvoreno za HR  
+Remote EMEA je dostupan iz Hrvatske i Python se poklapa, ali uloga je backend/infrastrukturni rad na distribuiranoj pohrani bez web fokusa, a traži Ceph iskustvo i Go kojih u profilu nema.
+
+⚠️ Traži iskustvo s Cephom, kojeg nema u profilu; Traži Golang, koji nije naveden u vještinama; Specijalizirana systems/storage domena, daleko od full stack profila; Zahtjevi su odrezani u oglasu (nepotpun tekst); Međunarodna putovanja nekoliko puta godišnje
+
+## 45 · [UX Designer - Developer experience](https://jobicy.com/jobs/159603-ux-designer-developer-experience)
+Canonical · 🌍 Remote · Jobicy  
+Lokacija: Remote (EMEA) – otvoreno za HR  
+Oglas je za UX dizajnera, a ne za developersku ulogu, pa samo djelomično odgovara kandidatovom profilu, iako lokacija (remote EMEA, otvoreno za HR) i dizajnersko iskustvo u Figmi daju određeni preklop.
+
+⚠️ Uloga je UX dizajner, a ne full stack/backend/frontend developer; Traži diplomu iz UX-a, dizajna ili STEM-a te izvrsnu akademsku povijest; Traži ozbiljno znanje user researcha i design systema; Opis je djelomično odrezan, pa nije jasno koliko godina iskustva se traži
+
+## 28 · [Software Engineer - Edge AI](https://jobicy.com/jobs/159589-software-engineer-edge-ai)
+Canonical · 🌍 Remote · Jobicy  
+Lokacija: Remote (EMEA) – otvoreno za HR  
+Oglas traži Go ili C++ i sistemski rad na Linuxu/edge AI-ju, a kandidat je full stack (JS/TS/Python) bez tog stacka; lokacija (remote EMEA, HR) je u redu.
+
+⚠️ Traži Go ili C++ (kandidat ih nema u vještinama); Traži 3+ godine profesionalnog iskustva s Go/C++ (kandidat ima 2+ godine, full stack); Fokus na Linux, embedded i edge AI, izvan full stack profila; Nema web/full stack komponente u opisu posla
 
 # 🌐 Ostali online poslovi
 
-## 88 · [Visual Designer](https://himalayas.app/companies/canonical/jobs/visual-designer?utm_source=api)
-Canonical · 🌍 Remote · Himalayas  
-Lokacija: Remote (Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Finland, France, French Guiana, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hungary, Iceland, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jersey, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Martinique, Mauritania, Mauritius, Mayotte, Moldova, Monaco, Montenegro, Morocco, Mozambique, Namibia, Netherlands, Niger, Nigeria, North Macedonia, Norway, Oman, Palestine, State of, Poland, Portugal, Qatar, Romania, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Sint Maarten (Dutch part), Slovakia, Slovenia, Somalia, South Africa, South Sudan, Spain, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Tajikistan, Tanzania, Togo, Tunisia, Turkey, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands) – otvoreno za HR  
-Kandidat ima dokazano grafičko dizajnersko iskustvo od 2018. s Figmom, Photoshopom i Illustratorom, a oglas je otvoren za Hrvatsku, tvrtka je poznata i legitimna.
+## 78 · [Customer Support & Success Specialist](https://himalayas.app/companies/openproject-gmbh/jobs/customer-support-success-specialist?utm_source=api)
+OpenProject GmbH · 🌍 Remote · Himalayas  
+Lokacija: Remote (Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands) – otvoreno za HR  
+Podrška korisnicima na engleskom uz tehničko znanje dobar je spoj s kandidatovim IT iskustvom, a tvrtka je provjerljiva i oglas je otvoren za Hrvatsku.
 
-⚠️ Traži izvrstan akademski uspjeh u srednjoj školi i na fakultetu; Traži vodstvo i mentorstvo, što kandidat nije jasno dokazao; Iskustvo s UI design sustavima nije izričito navedeno; Opis posla je djelomično nepotpun
+⚠️ Traži telefonsku komunikaciju s korisnicima; Opis je odrezan, pa nije jasno traži li se njemački jezik; Tvrtka je iz Njemačke, pa je moguće da je njemački poželjan ili obavezan; Uključuje održavanje treninga i onboarding poziva, što može zahtijevati iskustvo koje kandidat nema
 
-## 70 · [Customer Support Specialist - Fully Remote](https://himalayas.app/companies/mercor/jobs/customer-support-specialist-fully-remote?utm_source=api)
-Mercor · 🌍 Remote · Himalayas  
-Lokacija: Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam) – otvoreno za HR  
-Plaća: 40,000–50,000 USD/annual  
-Uloga kombinira web debugging i korisničku podršku na engleskom, što dobro odgovara kandidatovu iskustvu, ali oglas je nejasan jer naslov kaže Customer Support Specialist, a pozicija je navedena kao Customer Success Engineer (LatAm), dok je Hrvatska na listi zemalja.
+## 68 · [Data Annotator](https://himalayas.app/companies/micro1/jobs/data-annotator?utm_source=api)
+micro1 · 🌍 Remote · Himalayas  
+Lokacija: Remote (Worldwide) – otvoreno za HR  
+Plaća: 6–10 USD/hourly  
+Posao spada u AI training i evaluaciju, što kandidat može obaviti, a tvrtka je poznata, ali oglas traži iskustvo s video i audio anotacijom koje kandidat nema i ne navodi plaću.
 
-⚠️ Naslov i pozicija se ne podudaraju (Support Specialist vs. Customer Success Engineer); Pozicija je označena kao (LatAm), a Hrvatska je u listi zemalja, pa dostupnost nije jasna; Traži iskustvo sa support platformama (Zendesk, Intercom, Freshdesk) koje kandidat eksplicitno nema; Traži 2-5 godina iskustva u podršci ili SaaS radu, a kandidat ima 2+ godine općenito; Ugovorni rad (Contract) bez detalja o uvjetima i stabilnosti; Proces uključuje AI intervju temeljen na životopisu
+⚠️ Nije navedena plaća ni način plaćanja; Traži iskustvo u data annotation koje kandidat nema izravno; Fokus na video i audio anotaciju, što nije kandidatova jezgra; Nejasno o kojem klijentu i domeni je riječ
 
-## 65 · [Admin Support Specialist - Fully Remote | Upto $80/hr](https://himalayas.app/companies/mercor/jobs/admin-support-specialist-fully-remote-upto-80-hr?utm_source=api)
+## 60 · [UX Designer - Infrastructure](https://jobicy.com/jobs/159604-ux-designer-infrastructure)
+Canonical · 🌍 Remote · Jobicy  
+Lokacija: Remote (EMEA) – otvoreno za HR  
+Canonical je poznata i legitimna tvrtka s jasnim remote EMEA oglasom otvorenim za Hrvatsku, a kandidatovo dizajnersko iskustvo (Figma, web dizajn) je djelomično relevantno, ali oglas traži UX iskustvo i design systeme koje kandidat nema dokazano.
+
+⚠️ Kandidat ima grafički i web dizajn, ali nema dokazano UX istraživanje ni iskustvo s design sustavima; Traži se 'exceptional academic track record' koji nije jasno dokaziv; Opis je skraćen pa su zahtjevi nepotpuni; Uloga vjerojatno očekuje više iskustva nego što kandidat ima
+
+## 35 · [DaVinci Resolve Expert - macOS - AI Trainer](https://himalayas.app/companies/mercor/jobs/davinci-resolve-expert-macos-ai-trainer?utm_source=api)
 Mercor · 🌍 Remote · Himalayas  
 Lokacija: Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam) – otvoreno za HR  
-Plaća: 30–80 USD/hourly  
-Mercor je provjerljiva tvrtka i posao je od kuće s Hrvatskom na listi, ali su opis (evaluacija dokumenata) i naslov (Executive Assistant/Admin) nejasni, a kandidat nema jasno navedeno iskustvo s Office alatima ni s relevantnom domenom.
+Plaća: 30–40 USD/hourly  
+Oglas traži DaVinci Resolve stručnost i macOS uređaj, a kandidat to nigdje ne navodi, pa je match slab unatoč iskustvu s video montažom i dizajnom.
 
-⚠️ Naslov ne odgovara opisu posla (Executive Assistant vs. evaluacija dokumenata); Nejasna domena dokumenata i nedostaje iskustvo u relevantnoj domeni; Zahtjev za snažnim znanjem Excela, PowerPointa i Worda nije potvrđen u profilu; Proces uključuje AI intervju na temelju životopisa; Plaćanje od 30 do 80 USD/h djeluje visoko za ovakav posao bez jasnih detalja
+⚠️ Obavezan macOS s instaliranim DaVinci Resolveom, a kandidat nema Mac ni iskustvo s Resolveom; Traži iskustvo s profesionalnim post-produkcijskim alatima koje kandidat nema (samo CapCut); Kandidat bi morao proći AI intervju i prijavu od 20-30 minuta; Ugovor na određeno (contract) bez jamstva kontinuiranog posla
 
-## 62 · [IT Support Specialist (m/f/d)](https://himalayas.app/companies/infor/jobs/it-support-specialist-m-f-d?utm_source=api)
-Infor · 🌍 Remote · Himalayas  
-Lokacija: Remote (Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands) – otvoreno za HR  
-Legitimna tvrtka i remote je otvoren za Hrvatsku, ali uloga traži iskustvo u upravljanju velikim incidentima i Cloud Operations procesima, što kandidat nema dokumentirano.
+## 35 · [UX Designer - Design systems](https://jobicy.com/jobs/159602-ux-designer-design-systems)
+Canonical · 🌍 Remote · Jobicy  
+Lokacija: Remote (EMEA) – otvoreno za HR  
+Canonical je legitimna tvrtka i posao je remote za EMEA, ali traži specifično UX/design systems iskustvo u složenim okruženjima i jak portfelj, što kandidat nema (ima grafički dizajn, ne UX ni design systeme).
 
-⚠️ Traži iskustvo u upravljanju major incidentima i koordinaciji tehničkih timova; Nema dokazanog ITSM/Cloud Operations iskustva; 24x7x365 smjene i dežurstva vikendom; Opis je skraćen, nije jasno koji su točni zahtjevi
-
-## 58 · [Technical Support Specialist - Nightshift (all genders)](https://himalayas.app/companies/contabo/jobs/technical-support-specialist-nightshift-all-genders?utm_source=api)
-Contabo · 🌍 Remote · Himalayas  
-Lokacija: Remote (Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden) – otvoreno za HR  
-Legitiman poslodavac i remote za HR, ali uloga L3 sysadmin traži dublje Linux i Windows server iskustvo i rad s hardverom, a kandidat to nema jasno dokazano.
-
-⚠️ L3 sysadmin razina, a kandidat nema dokazano iskustvo s Linux administracijom i Windows serverima; Rad s hardverom nije u kandidatovu profilu; Komunikacija s klijentima na njemačkom (kandidat ne govori njemački); Noćna smjena (nightshift); Traži IT obrazovanje ili relevantno IT iskustvo
-
-## 30 · [Technical Support Specialist (all genders)](https://himalayas.app/companies/contabo/jobs/technical-support-specialist-all-genders?utm_source=api)
-Contabo · 🌍 Remote · Himalayas  
-Lokacija: Remote (Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands) – otvoreno za HR  
-Contabo je legitimna tvrtka i posao je IT podrška na engleskom, ali traži jaku Linux i Windows server administraciju koju kandidat iz profila nema, a opis se u više dijelova proturječi o lokaciji (Češka).
-
-⚠️ Opis navodi rad 'within the Czech Republic', a lista lokacija uključuje Hrvatsku, pa nije jasno može li se javiti iz HR; Traži vrlo dobro znanje Linux administracije (shell) i Windows server administraciju, što nije u profilu; Traži tehničko strukovno obrazovanje ili relevantno iskustvo u IT sektoru koje kandidat nema; Treća razina tehničke podrške s 24/7 radom i upravljanjem serverima, nije početnička uloga; Poželjan njemački jezik, kandidat ga ne govori
+⚠️ Traži iskustvo s design systemima u složenim okruženjima, kojeg kandidat nema; Zahtijeva portfelj s component libraries i dokumentacijom, a kandidat nema takav dokaz; Vjerojatno razina senior/mid, a kandidat nema UX iskustvo; Opis je skraćen i nedovršen
 
