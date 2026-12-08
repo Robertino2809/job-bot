@@ -1,3 +1,13 @@
 {
- "offset": 258317249
+ "offset": 258317249,
+ "zadnja_provjera": {
+  "vrijeme": "2026-12-08T00:47",
+  "ok": true,
+  "greska": null,
+  "primljeno": 0,
+  "klikova": 0,
+  "naredbi": 0,
+  "preskoceno_drugi_chat": 0,
+  "preskoceno_nepoznat_oglas": 0
+ }
 }
