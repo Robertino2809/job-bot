@@ -1895,5 +1895,72 @@
   "notified": false,
   "status": "novo",
   "history": []
+ },
+ "2ea2bb8a994c07b9": {
+  "title": "Full Stack Engineer",
+  "company": "infisical",
+  "url": "https://jobicy.com/jobs/159681-full-stack-engineer-8",
+  "source": "Jobicy",
+  "track": "dev",
+  "tier": "remote_eligible",
+  "score": 78,
+  "found": "2026-12-09",
+  "notified": true,
+  "status": "novo",
+  "history": [],
+  "msg_id": 179,
+  "msg_text": "<b>78</b> · <a href=\"https://jobicy.com/jobs/159681-full-stack-engineer-8\">Full Stack Engineer</a>\ninfisical · 🌍 Remote · Jobicy\n<i>Remote (Brazil,  Canada,  Europe,  USA) – otvoreno za HR</i>\n→ Full stack uloga s React/TypeScript stackom odgovara profilu, ali oglas traži &#x27;deep mastery&#x27; i rad po američkom vremenu, a iskustvo nije navedeno pa je razina moguće viša od kandidatove.\n⚠️ Mora raditi po US radnom vremenu (Must work US hours); Traži &#x27;deep technical mastery&#x27; JavaScript ekosustava, što sugerira mid-senior razinu; Iskustvo nije eksplicitno navedeno"
+ },
+ "38705c0fb50aa358": {
+  "title": "Software Engineer - Product",
+  "company": "Mercury",
+  "url": "https://weworkremotely.com/remote-jobs/mercury-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+  "source": "We Work Remotely",
+  "track": "dev",
+  "tier": "remote_eligible",
+  "score": 65,
+  "found": "2026-12-09",
+  "notified": false,
+  "status": "novo",
+  "history": []
+ },
+ "4f31093fbcdbbd44": {
+  "title": "Associate Backend Engineer",
+  "company": "GitLab",
+  "url": "https://weworkremotely.com/remote-jobs/gitlab-associate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+  "source": "We Work Remotely",
+  "track": "dev",
+  "tier": "remote_eligible",
+  "score": 60,
+  "found": "2026-12-09",
+  "notified": false,
+  "status": "novo",
+  "history": []
+ },
+ "4d2f4159d0d17cc8": {
+  "title": "Data Analytics Engineer",
+  "company": "Coinbase",
+  "url": "https://weworkremotely.com/remote-jobs/coinbase-data-analytics-engineer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+  "source": "We Work Remotely",
+  "track": "dev",
+  "tier": "remote_eligible",
+  "score": 45,
+  "found": "2026-12-09",
+  "notified": false,
+  "status": "novo",
+  "history": []
+ },
+ "27837169226bd9a7": {
+  "title": "Technical Support Engineer",
+  "company": "BeyondTrust",
+  "url": "https://weworkremotely.com/remote-jobs/beyondtrust-technical-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+  "source": "We Work Remotely",
+  "track": "online",
+  "tier": "remote_eligible",
+  "score": 32,
+  "found": "2026-12-09",
+  "notified": false,
+  "status": "novo",
+  "history": []
  }
 }
