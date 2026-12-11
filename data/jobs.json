@@ -2055,5 +2055,33 @@
   "notified": false,
   "status": "novo",
   "history": []
+ },
+ "b7e2e8c08936a33a": {
+  "title": "Front-End Developer (Flex-Time) (Remote/Global)",
+  "company": "Motu Novu LLC",
+  "url": "https://himalayas.app/companies/motu-novu-llc/jobs/front-end-developer-flex-time-global?utm_source=api",
+  "source": "Himalayas",
+  "track": "dev",
+  "tier": "remote_eligible",
+  "score": 78,
+  "found": "2026-12-11",
+  "notified": true,
+  "status": "novo",
+  "history": [],
+  "msg_id": 185,
+  "msg_text": "<b>78</b> · <a href=\"https://himalayas.app/companies/motu-novu-llc/jobs/front-end-developer-flex-time-global?utm_source=api\">Front-End Developer (Flex-Time) (Remote/Global)</a>\nMotu Novu LLC · 🌍 Remote · Himalayas\n<i>Remote (Worldwide) – otvoreno za HR</i>\n💰 35–50 USD/hourly\n→ Dobar match za frontend ulogu (React, TypeScript, remote iz EU-a), ali oglas traži PHP/Symfony i 3+ godine iskustva, što kandidat djelomično nema.\n⚠️ Traži PHP i Symfony, a kandidat ih nema u profilu; Traži 3+ godine iskustva, kandidat ima 2+; Emotion (CSS-in-JS) nije u vještinama kandidata"
+ },
+ "2d85e4d129f84442": {
+  "title": "Technical Support Engineer Contract",
+  "company": "CertifyOS",
+  "url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
+  "source": "RemoteOK",
+  "track": "online",
+  "tier": "unknown",
+  "score": 5,
+  "found": "2026-12-11",
+  "notified": false,
+  "status": "novo",
+  "history": []
  }
 }
