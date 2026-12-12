@@ -1,65 +1,57 @@
-# Novi oglasi · 11.12.2026. 22:26 · 2 od 8 novih
+# Novi oglasi · 12.12.2026. 21:05 · 2 od 7 novih
 
 # 💻 Developer
 
-## 78 · [Software Engineer - Console](https://jobicy.com/jobs/160794-software-engineer-console)
-XBOW · 🌍 Remote · Jobicy  
-Lokacija: Remote (Argentina,  Europe,  USA) – otvoreno za HR  
-Full stack uloga s TypeScript, React i AWS stackom dobro odgovara profilu, a remote za Europu uključuje Hrvatsku, ali Kotlin i Go nisu u profilu, a traženo iskustvo nije jasno jer je opis odrezan.
+## 92 · [Full-Stack Engineer (TypeScript, React, Cloudflare Workers)](https://news.ycombinator.com/item?id=50862074)
+Stradem · 🌍 Remote · HN Who is hiring  
+Lokacija: REMOTE (6+ hours overlap with CET) | Contract, part time or full time, path to permanent | https://stradem.com Stradem is an early-stage startup building Digital Twins, a platform that helps enterprise growth teams test ideas before they invest in them. The foundations are built, and we're adding AI assistants and agentic workflows. You'll work directly with our CTO on product features, our AI assistant and data connectors. We build with TypeScript, React, Cloudflare Workers, Vitest and Playwright, and we use AI coding agents every day. We're looking for someone who loves the fundamentals of coding, is excited about what AI adds, and drives work forward on their own. To apply, email recruiting@stradem.com with "HN" in the subject and all five of these: a link to code you're proud of, a few lines on something you built and how you tested it, a recording of up to five minutes of you working with a coding agent, your time zone and CET overlap, and your resume or LinkedIn profile. We only consider complete applications.  
+Full-stack uloga s TypeScriptom i Reactom dobro odgovara kandidatovom profilu, a remote rad uz 6+ sati preklapanja s CET-om je dostupan iz Hrvatske.
 
-⚠️ Kotlin i Go nisu u profilu kandidata; Traženo iskustvo nije navedeno (opis je odrezan); Opis nije potpun pa su zahtjevi nejasni
+⚠️ Cloudflare Workers nije u kandidatovom profilu; Rani stadij startupa uz nejasnu sigurnost posla; Ugovorni ili part-time oblik, plaća nije navedena; Prijava traži 5-minutni video snimak rada s AI agentom
 
-## 70 · [Internal Developer Experience Engineer](https://jobicy.com/jobs/168493-internal-developer-experience-engineer)
-Elevenlabs · 🌍 Remote · Jobicy  
-Lokacija: Remote (Croatia,  Czechia,  Hungary,  Ireland,  Poland,  Spain,  Switzerland,  UK) – otvoreno za HR  
-Remote je dostupan iz Hrvatske i tvrtka je relevantna, ali uloga je više interni platform/DevEx inženjering nego full stack, a stack i traženo iskustvo nisu jasno vidljivi u oglasu.
+## 70 · [Intermediate Backend Engineer](https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs)
+GitLab · 🌍 Remote · We Work Remotely  
+Lokacija: Remote (Anywhere in the World)  
+Backend uloga u legitimnoj tvrtki, remote dostupan iz EU, ali oglas traži Ruby on Rails ili Go, a kandidat ih ne navodi u vještinama.
 
-⚠️ Opis je odrezan, pa nisu vidljivi stack, zahtjevi i traženo iskustvo; Uloga je više DevEx/platform nego full stack ili frontend, što slabije odgovara profilu; Vjerojatno mid-senior razina, što treba provjeriti
+⚠️ Traženi jezici Ruby on Rails ili Go nisu u profilu kandidata; Traženo iskustvo nije jasno iz oglasa (tekst je skraćen); Očekuje se rad s minimalnim vodstvom i samostalnost u asinkronom okruženju
 
-## 65 · [Full Stack Developer](https://himalayas.app/companies/micro1/jobs/full-stack-developer-3177419367?utm_source=api)
-micro1 · 🌍 Remote · Himalayas  
+## 65 · [Product Engineering](https://jobicy.com/jobs/155050-product-engineering)
+Polar · 🌍 Remote · Jobicy  
+Lokacija: Remote (Europe,  USA) – otvoreno za HR  
+Oglas traži full stack inženjera s dobrim fit-om za stack i remote prijavu iz Hrvatske, ali je usmjeren na senior razinu, a traženo iskustvo nije jasno navedeno u vidljivom dijelu.
+
+⚠️ Eksplicitno traži senior inženjere; Traženo iskustvo nije navedeno u vidljivom dijelu oglasa; Naglasak na product judgement i design sensibility, izvan kandidatovog glavnog profila; Opis je odrezan, pa nije poznat puni popis zahtjeva
+
+## 45 · [AI-Assisted Developer Workflows (Trace) AI Task Auditor - Freelance AI Trainer P](https://himalayas.app/companies/inv/jobs/ai-assisted-developer-workflows-trace-ai-task-auditor-freelance-ai-trainer-p?utm_source=api)
+Invisible Technologies · 🌍 Remote · Himalayas  
 Lokacija: Remote (Worldwide) – otvoreno za HR  
-Plaća: 65–120 USD/hourly  
-Stack (JavaScript, TypeScript, Python, React, Django) i remote worldwide opcija odgovaraju kandidatu, ali je posao pretežno AI evaluacija s nesigurnim, povremenim angažmanom umjesto klasičnog full stack razvoja.
+Plaća: 70–100 USD/hourly  
+Oglas je freelance AI trainer posao za evaluaciju zadataka, a ne klasična full stack uloga, pa stack i tip posla slabo odgovaraju profilu, iako je remote i otvoren za Hrvatsku.
 
-⚠️ Ad hoc angažman bez garantiranih sati; Glavni posao je evaluacija AI odgovora, a ne razvoj aplikacija; Traži se aktivna plaćena Microsoft 365 pretplata i iskustvo s Claude Cowork alatom; Opis je u dijelu tekst odrezan, pa nije potpuno jasno što se točno očekuje; Ugovor kao contractor bez jamstva stabilnog prihoda
+⚠️ Nije developerska uloga nego AI training/evaluacija zadataka; Nema konkretnog tech stacka ni tehnologija; Traži iskustvo s telemetrijom i trace analizom, što kandidat nije naveo; Nejasan opseg i nepotpuni naslov; Freelance ugovor bez benefita, plaća se određuje naknadno
 
-## 65 · [Software Engineer](https://jobicy.com/jobs/168504-software-engineer-19)
-Carrot · 🌍 Remote · Jobicy  
-Lokacija: Remote (Anywhere) – otvoreno za HR  
-Remote oglas otvoren za HR i legitimna tvrtka, ali stack i traženo iskustvo nisu jasni jer je opis odrezan, a naglasak na samostalnosti i vlasništvu nad radom upućuje na mid/senior razinu.
+## 30 · [Programer (m/ž)](https://mojposao.hr/posao/34dd9f69-bc0c-4946-bcb6-6927d935afcc/programer-m-z)
+Karlovačka banka d.d. · 🇭🇷 Ostatak HR · MojPosao  
+Lokacija: Karlovac  
+Oglas traži Oracle, PL/SQL i Java, što nije u kandidatovom profilu, a lokacija Karlovac nije među prioritetnim lokacijama.
 
-⚠️ Opis oglasa je nepotpun, stack nije naveden; Traženo iskustvo nije navedeno; Naglasak na end-to-end vlasništvu i DRI ulozi upućuje na senior razinu; Generička uloga Software Engineer, nejasan tip (full stack, backend ili frontend)
-
-## 58 · [Frontend Engineer – Angular (m/f/d)](https://himalayas.app/companies/lobster-data-gmbh/jobs/frontend-engineer-angular-m-f-d?utm_source=api)
-Lobster DATA GmbH · 🌍 Remote · Himalayas  
-Lokacija: Remote (Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands) – otvoreno za HR  
-Posao je frontend (niži prioritet od full stacka) i traži Angular, koji kandidat ne navodi, uz 3+ godine iskustva pri 2+ godine kandidatovog iskustva, ali TypeScript, REST i Python iskustvo dobro odgovaraju.
-
-⚠️ Traži Angular, a kandidat ima iskustvo s Reactom/Next.js; Traži 3+ godine frontend iskustva, a kandidat ima 2+; Traži Jasmine/Karma testiranje, što nije u profilu; Oglas je nekonzistentan: spominje i 'internship' i 'Frontend Engineer'; Tekst je nepotpun (nedovršena rečenica 'Modern of') i nejasan u dijelu o vremenskom okviru zapošljavanja
-
-## 55 · [Backend Engineer](https://himalayas.app/companies/micro1/jobs/backend-engineer-6781189251?utm_source=api)
-micro1 · 🌍 Remote · Himalayas  
-Lokacija: Remote (Worldwide) – otvoreno za HR  
-Plaća: 65–120 USD/hourly  
-Backend uloga s Python/TypeScript stackom odgovara kandidatu, ali je zapravo posao evaluacije AI odgovora s nesigurnim, povremenim zadacima, a ne razvoj softvera.
-
-⚠️ Ad hoc posao bez zajamčenog ili stalnog priliva zadataka; Stvarni opseg je AI training/evaluacija, a ne backend razvoj; Traži aktivnu plaćenu Microsoft 365 pretplatu i specifične alate (Claude Cowork); Nejasan i općenit opis posla
-
-## 45 · [Frontend Engineer](https://himalayas.app/companies/micro1/jobs/frontend-engineer-2112035209?utm_source=api)
-micro1 · 🌍 Remote · Himalayas  
-Lokacija: Remote (Worldwide) – otvoreno za HR  
-Plaća: 65–120 USD/hourly  
-Stack (React, TypeScript, JavaScript) i remote dostupnost za Hrvatsku odgovaraju, ali posao je zapravo ad hoc AI evaluacija bez garantiranog angažmana, a ne stvarni frontend razvoj.
-
-⚠️ Ad hoc rad bez garantiranog ili stalnog angažmana; Glavni posao je AI evaluacija, a ne razvoj softvera; Zahtijeva aktivnu plaćenu Microsoft 365 pretplatu o trošku kandidata; Nejasan opis posla i naknade; Uloga pod-kontraktor preko posrednika (micro1)
+⚠️ Stack (Oracle, PL/SQL, Java) ne odgovara profilu (JS/TS/Python); Lokacija Karlovac, izvan Osijeka i Zagreba, tj. ostatak Hrvatske; Traži magistra struke, a kandidat tek završava diplomski (2027.); Uloga je pretežno održavanje internih bankarskih aplikacija i DevSecOps, ne full stack razvoj; Traženo iskustvo nije navedeno
 
 # 🌐 Ostali online poslovi
 
-## 22 · [Research Scientist, Real-Time Video Generation](https://jobicy.com/jobs/161001-research-scientist-real-time-video-generation)
-Cantina Labs · 🌍 Remote · Jobicy  
-Lokacija: Remote (Europe,  USA) – otvoreno za HR  
-Istraživačka uloga za generiranje videa u realnom vremenu traži duboko ML istraživačko iskustvo koje kandidat nema, a ne odgovara njegovim ne-developerskim vještinama.
+## 32 · [Product Designer, Growth](https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs)
+Anthropic · 🌍 Remote · We Work Remotely  
+Lokacija: Remote (Anywhere in the World)  
+Tvrtka je legitimna, ali je uloga senior Product Designer koja traži dubok product/UX iskustvo kojeg kandidat nema, a oglas navodi sjedište u SAD-u uz obavezna putovanja, pa je dostupnost iz Hrvatske nejasna.
 
-⚠️ Traži istraživačko ML iskustvo (vjerojatno doktorat ili objave) koje kandidat nema; Uloga nije među poslovima koje kandidat realno može raditi s postojećim znanjem; Opis je dijelom nepotpun, pa zahtjevi nisu u potpunosti jasni
+⚠️ Senior razina, a kandidat nema product/UX iskustvo za takvu ulogu; Sjedište i 'Remote-Friendly (Travel Required)' vezani uz SAD, nejasno može li se javiti iz Hrvatske; Obavezna putovanja; Opis posla je dugačak i fokusiran na product growth strategiju, a ne na grafički dizajn
+
+## 25 · [Detective & Police Officers - Freelance AI Trainer Project](https://himalayas.app/companies/inv/jobs/detective-police-officers-freelance-ai-trainer-project?utm_source=api)
+Invisible Technologies · 🌍 Remote · Himalayas  
+Lokacija: Remote (Worldwide) – otvoreno za HR  
+Plaća: 6–65 USD/hourly  
+Oglas traži iskustvo u policiji ili istrazi, a kandidat ga nema, pa uloga nije realna unatoč tome što AI evaluacija odgovara njegovom profilu.
+
+⚠️ Traži iskustvo u policiji/istrazi koje kandidat nema; Naslov i opis se ne poklapaju (naziv posla je nepotpun: 'Detective & Police Office'); Raspon plaće od $6 do $65 po satu je nejasan i ovisi o procjeni; Status freelancera/contractora bez benefita, s vlastitom opremom
 

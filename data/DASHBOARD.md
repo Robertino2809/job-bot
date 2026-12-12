@@ -1,13 +1,13 @@
 # 📊 Job Agent – dashboard
 
-_Osvježeno: 11.12.2026. 22:26 (UTC)_
+_Osvježeno: 12.12.2026. 21:06 (UTC)_
 
 | Pronađeno | Prijavljeno | Javili su se | Intervjui | Ponude | Odbijeno |
 |:-:|:-:|:-:|:-:|:-:|:-:|
-| **24** | **0** | **0** | **0** | **0** | 0 |
-| +24 ovaj tjedan | +0 ovaj tjedan | – prijava | – prijava | | |
+| **26** | **0** | **0** | **0** | **0** | 0 |
+| +26 ovaj tjedan | +0 ovaj tjedan | – prijava | – prijava | | |
 
-Agent je ukupno ocijenio **165** novih oglasa; na Telegram je poslao one iznad praga. Označeno kao „ne zanima”: 0.
+Agent je ukupno ocijenio **172** novih oglasa; na Telegram je poslao one iznad praga. Označeno kao „ne zanima”: 0.
 
 ## Tjedni pregled
 
@@ -15,7 +15,7 @@ Agent je ukupno ocijenio **165** novih oglasa; na Telegram je poslao one iznad p
 xychart-beta
   title "Pronađeno (stupci) i prijavljeno (linija) po tjednu"
   x-axis ["19.10.", "26.10.", "02.11.", "09.11.", "16.11.", "23.11.", "30.11.", "07.12."]
-  bar [0, 0, 0, 0, 0, 0, 0, 24]
+  bar [0, 0, 0, 0, 0, 0, 0, 26]
   line [0, 0, 0, 0, 0, 0, 0, 0]
 ```
 
@@ -35,10 +35,11 @@ Koji izvori ti stvarno donose odgovore – tamo ulaži vrijeme.
 |---|:-:|:-:|:-:|:-:|
 | Himalayas | 18 | 0 | 0 | – |
 | Jobicy | 6 | 0 | 0 | – |
+| HN Who is hiring | 1 | 0 | 0 | – |
+| We Work Remotely | 1 | 0 | 0 | – |
 | Remotive | 0 | 0 | 0 | – |
-| HN Who is hiring | 0 | 0 | 0 | – |
-| We Work Remotely | 0 | 0 | 0 | – |
 | RemoteOK | 0 | 0 | 0 | – |
+| MojPosao | 0 | 0 | 0 | – |
 
 ## Aktivne prijave
 
