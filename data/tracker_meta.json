@@ -1,9 +1,9 @@
 {
  "offset": 258317249,
  "zadnja_provjera": {
-  "vrijeme": "2026-12-13T20:21",
-  "ok": true,
-  "greska": null,
+  "vrijeme": "2026-12-14T09:10",
+  "ok": false,
+  "greska": "nema odgovora od Telegrama",
   "primljeno": 0,
   "klikova": 0,
   "naredbi": 0,

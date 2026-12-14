@@ -1,6 +1,6 @@
 # 📊 Job Agent – dashboard
 
-_Osvježeno: 13.12.2026. 20:23 (UTC)_
+_Osvježeno: 14.12.2026. 09:11 (UTC)_
 
 | Pronađeno | Prijavljeno | Javili su se | Intervjui | Ponude | Odbijeno |
 |:-:|:-:|:-:|:-:|:-:|:-:|
@@ -14,8 +14,8 @@ Agent je ukupno ocijenio **183** novih oglasa; na Telegram je poslao one iznad p
 ```mermaid
 xychart-beta
   title "Pronađeno (stupci) i prijavljeno (linija) po tjednu"
-  x-axis ["19.10.", "26.10.", "02.11.", "09.11.", "16.11.", "23.11.", "30.11.", "07.12."]
-  bar [0, 0, 0, 0, 0, 0, 0, 27]
+  x-axis ["26.10.", "02.11.", "09.11.", "16.11.", "23.11.", "30.11.", "07.12.", "14.12."]
+  bar [0, 0, 0, 0, 0, 0, 27, 0]
   line [0, 0, 0, 0, 0, 0, 0, 0]
 ```
 
