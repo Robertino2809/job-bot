@@ -2431,5 +2431,61 @@
   "notified": false,
   "status": "novo",
   "history": []
+ },
+ "8b01e7e2f984463b": {
+  "title": "Software Engineer - Turso",
+  "company": "Supabase",
+  "url": "https://jobicy.com/jobs/168883-software-engineer-turso",
+  "source": "Jobicy",
+  "track": "dev",
+  "tier": "remote_eligible",
+  "score": 28,
+  "found": "2026-12-15",
+  "notified": false,
+  "status": "novo",
+  "history": []
+ },
+ "b5d40c7334de6734": {
+  "title": "Graphic Designer",
+  "company": "Ecommaster/ BoxHero Underwear",
+  "url": "https://himalayas.app/companies/ecommaster-boxhero-underwear/jobs/graphic-designer?utm_source=api",
+  "source": "Himalayas",
+  "track": "online",
+  "tier": "remote_eligible",
+  "score": 84,
+  "found": "2026-12-15",
+  "notified": true,
+  "status": "novo",
+  "history": [],
+  "msg_id": 199,
+  "msg_text": "<b>84</b> · <a href=\"https://himalayas.app/companies/ecommaster-boxhero-underwear/jobs/graphic-designer?utm_source=api\">Graphic Designer</a>\nEcommaster/ BoxHero Underwear · 🌍 Remote · Himalayas\n<i>Remote (Afghanistan, Albania, Andorra, Anguilla, Antigua and Barbuda, Argentina, Armenia, </i>\n💰 1,000–1,500 USD/annual\n→ Dizajn od 2018. i Figma/Canva/Photoshop iskustvo dobro odgovaraju, oglas je otvoren za Hrvatsku, a glavni nedostaci su nedostatak jasnih podataka o plaći i AI alata poput Midjourneyja.\n⚠️ Nema vidljivog podatka o plaći ni uvjetima ugovora; Marketinški hype jezik bez detalja o timu i poslu; Prijava preko vanjskog obrasca"
+ },
+ "bc6f6c41688b63a8": {
+  "title": "Short-Form Content Editor (Remote, Worldwide)",
+  "company": "BOLT FARM TREEHOUSE",
+  "url": "https://himalayas.app/companies/bolt-farm-treehouse/jobs/short-form-content-editor-remote-worldwide?utm_source=api",
+  "source": "Himalayas",
+  "track": "online",
+  "tier": "remote_eligible",
+  "score": 76,
+  "found": "2026-12-15",
+  "notified": true,
+  "status": "novo",
+  "history": [],
+  "msg_id": 200,
+  "msg_text": "<b>76</b> · <a href=\"https://himalayas.app/companies/bolt-farm-treehouse/jobs/short-form-content-editor-remote-worldwide?utm_source=api\">Short-Form Content Editor (Remote, Worldwide)</a>\nBOLT FARM TREEHOUSE · 🌍 Remote · Himalayas\n<i>Remote (Worldwide) – otvoreno za HR</i>\n→ Montaža videa je među kandidatovim realnim vještinama (CapCut, wedding video), tvrtka i platforma su provjerljivi, ali oglas traži portfolio short-form edita s dokazanim rezultatima, a kandidat ima uglavnom wedding sadržaj.\n⚠️ Traži portfolio short-form edita koji &#x27;performiraju&#x27;, a kandidat nema dokazano viralni short-form rad; Zahtjev za svakodnevnom dostupnošću i brzim rokovima (same-day/next-day); Plaća nije konkretno navedena (samo postotak iznad tržišne cijene)"
+ },
+ "21ce72f0686a0014": {
+  "title": "AI Trainer (Physical Sciences)",
+  "company": "micro1",
+  "url": "https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences?utm_source=api",
+  "source": "Himalayas",
+  "track": "online",
+  "tier": "remote_eligible",
+  "score": 22,
+  "found": "2026-12-15",
+  "notified": false,
+  "status": "novo",
+  "history": []
  }
 }
