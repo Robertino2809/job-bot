@@ -1,13 +1,13 @@
 # 📊 Job Agent – dashboard
 
-_Osvježeno: 15.12.2026. 08:58 (UTC)_
+_Osvježeno: 16.12.2026. 05:14 (UTC)_
 
 | Pronađeno | Prijavljeno | Javili su se | Intervjui | Ponude | Odbijeno |
 |:-:|:-:|:-:|:-:|:-:|:-:|
 | **29** | **0** | **0** | **0** | **0** | 0 |
-| +15 ovaj tjedan | +0 ovaj tjedan | – prijava | – prijava | | |
+| +10 ovaj tjedan | +0 ovaj tjedan | – prijava | – prijava | | |
 
-Agent je ukupno ocijenio **187** novih oglasa; na Telegram je poslao one iznad praga. Označeno kao „ne zanima”: 0.
+Agent je ukupno ocijenio **191** novih oglasa; na Telegram je poslao one iznad praga. Označeno kao „ne zanima”: 0.
 
 ## Tjedni pregled
 
@@ -40,6 +40,7 @@ Koji izvori ti stvarno donose odgovore – tamo ulaži vrijeme.
 | Remotive | 0 | 0 | 0 | – |
 | RemoteOK | 0 | 0 | 0 | – |
 | MojPosao | 0 | 0 | 0 | – |
+| Posao.hr | 0 | 0 | 0 | – |
 
 ## Aktivne prijave
 

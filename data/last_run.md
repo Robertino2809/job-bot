@@ -1,35 +1,33 @@
-# Novi oglasi · 15.12.2026. 08:58 · 2 od 4 novih
-
-# 💻 Developer
-
-## 28 · [Software Engineer - Turso](https://jobicy.com/jobs/168883-software-engineer-turso)
-Supabase · 🌍 Remote · Jobicy  
-Lokacija: Remote (Anywhere) – otvoreno za HR  
-Oglas traži duboko sistemsko programiranje u Rustu i razvoj baze podataka, što nije full stack ni web backend iskustvo kandidata, a očekuje se senior razina.
-
-⚠️ Obavezan Rust, kandidat ga nema u profilu; Traži rad na internim strukturama baza podataka i low-level sustavima; Iskustvo s Kubernetesom i produkcijskim sustavima velikih razmjera; Senior/lead razina očekivanja; Nema poklapanja s full stack profilom (Next.js, Django, React)
+# Novi oglasi · 16.12.2026. 05:14 · 0 od 4 novih
 
 # 🌐 Ostali online poslovi
 
-## 84 · [Graphic Designer](https://himalayas.app/companies/ecommaster-boxhero-underwear/jobs/graphic-designer?utm_source=api)
-Ecommaster/ BoxHero Underwear · 🌍 Remote · Himalayas  
-Lokacija: Remote (Afghanistan, Albania, Andorra, Anguilla, Antigua and Barbuda, Argentina, Armenia, Aruba, Austria, Azerbaijan, Bahamas, Bahrain, Bangladesh, Barbados, Belarus, Belgium, Belize, Bermuda, Bhutan, Bolivia, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Brazil, Brunei Darussalam, Bulgaria, Cambodia, Canada, Cayman Islands, Chile, China, Colombia, Costa Rica, Croatia, Cuba, Curaçao, Cyprus, Czechia, Denmark, Dominica, Dominican Republic, Ecuador, El Salvador, Estonia, Falkland Islands (Malvinas), Faroe Islands, Finland, France, French Guiana, Georgia, Germany, Gibraltar, Greece, Greenland, Grenada, Guadeloupe, Guatemala, Guernsey, Guyana, Haiti, Holy See (Vatican City State), Honduras, Hong Kong, Hungary, Iceland, India, Indonesia, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jamaica, Japan, Jersey, Jordan, Kazakhstan, Kosovo, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Latvia, Lebanon, Liechtenstein, Lithuania, Luxembourg, Macao, Malaysia, Maldives, Malta, Martinique, Mexico, Moldova, Monaco, Mongolia, Montenegro, Montserrat, Myanmar, Nepal, Netherlands, Nicaragua, North Macedonia, Norway, Oman, Pakistan, Palestine, State of, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Puerto Rico, Qatar, Romania, Russian Federation, Saint Barthélemy, Saint Kitts and Nevis, Saint Lucia, Saint Martin (French part), Saint Pierre and Miquelon, Saint Vincent and the Grenadines, San Marino, Saudi Arabia, Serbia, Singapore, Sint Maarten (Dutch part), Slovakia, Slovenia, South Korea, Spain, Sri Lanka, Suriname, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Taiwan, Tajikistan, Thailand, Timor-Leste, Trinidad and Tobago, Turkey, Turkmenistan, Turks and Caicos Islands, Ukraine, United Arab Emirates, United Kingdom, United States, United States Minor Outlying Islands, Uruguay, Uzbekistan, Venezuela, Vietnam, Virgin Islands, British, Virgin Islands, U.S., Yemen, Åland Islands) – otvoreno za HR  
-Plaća: 1,000–1,500 USD/annual  
-Dizajn od 2018. i Figma/Canva/Photoshop iskustvo dobro odgovaraju, oglas je otvoren za Hrvatsku, a glavni nedostaci su nedostatak jasnih podataka o plaći i AI alata poput Midjourneyja.
-
-⚠️ Nema vidljivog podatka o plaći ni uvjetima ugovora; Marketinški hype jezik bez detalja o timu i poslu; Prijava preko vanjskog obrasca; Traži Midjourney i DALL·E iskustvo, kandidat ga nema eksplicitno navedenog
-
-## 76 · [Short-Form Content Editor (Remote, Worldwide)](https://himalayas.app/companies/bolt-farm-treehouse/jobs/short-form-content-editor-remote-worldwide?utm_source=api)
-BOLT FARM TREEHOUSE · 🌍 Remote · Himalayas  
-Lokacija: Remote (Worldwide) – otvoreno za HR  
-Montaža videa je među kandidatovim realnim vještinama (CapCut, wedding video), tvrtka i platforma su provjerljivi, ali oglas traži portfolio short-form edita s dokazanim rezultatima, a kandidat ima uglavnom wedding sadržaj.
-
-⚠️ Traži portfolio short-form edita koji 'performiraju', a kandidat nema dokazano viralni short-form rad; Zahtjev za svakodnevnom dostupnošću i brzim rokovima (same-day/next-day); Plaća nije konkretno navedena (samo postotak iznad tržišne cijene); Test uređivanja od sat vremena prije razgovora
-
-## 22 · [AI Trainer (Physical Sciences)](https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences?utm_source=api)
+## 38 · [Customer Support Email Analyst](https://himalayas.app/companies/micro1/jobs/customer-support-email-analyst-4426806341?utm_source=api)
 micro1 · 🌍 Remote · Himalayas  
 Lokacija: Remote (Worldwide) – otvoreno za HR  
-Oglas traži duboku stručnost u fizikalnim znanostima, publikacije i prethodno plaćeno iskustvo u AI treningu, što kandidat nema dokazano.
+Plaća: 10–20 USD/hourly  
+Oglas traži dokazano iskustvo u korisničkoj podršci i revizijama kvalitete takvog sadržaja, što kandidat nema, iako su AI evaluacija i tečan engleski blizu njegovih vještina.
 
-⚠️ Traži duboku stručnost u fizikalnim znanostima koju kandidat nema; Traži prethodno plaćeno iskustvo u AI treningu/evaluaciji na znanstvenim zadacima; Traži znanstvene publikacije ili istraživačke profile (arXiv, ORCID); Plaćanje po prihvaćenom zadatku, nejasan obračun; Kontraktorski posao bez stalnog radnog odnosa
+⚠️ Traženo iskustvo u korisničkoj podršci koje kandidat nema; Traženo iskustvo u evaluaciji/reviziji kvalitete korisničke podrške koje kandidat nema; Plaćanje i raspon plaće nisu navedeni; Ugovorni (contractor) status bez detalja o uvjetima
+
+## 30 · [Technical Support Engineer (Laravel/PHP)](https://weworkremotely.com/remote-jobs/fansapi-technical-support-engineer-laravel-php?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs)
+FansAPI · 🌍 Remote · We Work Remotely  
+Lokacija: Remote (Anywhere in the World)  
+Oglas traži Laravel/PHP razvoj, što kandidat nema u vještinama, a tvrtka i model poslovanja (OnlyFans API) zahtijevaju dodatnu provjeru legitimnosti.
+
+⚠️ Obavezan Laravel/PHP, a kandidat ga nema u vještinama; Nejasna provjerljivost tvrdnji o rastu i prodaji poslovanja; Poslovanje vezano uz OnlyFans podatke (sivo područje, moguća pitanja usklađenosti); Pokrivanje američkih vremenskih zona (rad u kasnim noćnim satima po HR vremenu)
+
+## 20 · [Agent/ica korisničke podrške na njemačkom jeziku u farmaceutskoj industriji](https://www.posao.hr/oglasi/agent-ica-korisnicke-podrske-na-njemackom-jeziku-u-farmaceutskoj-industriji/1261847/)
+Transcom WorldWide d.o.o. · 🌍 Remote · Posao.hr  
+Lokacija: Rad od kuće  
+Oglas zahtijeva njemački jezik, kojeg kandidat ne govori, a opis posla i uvjeti su gotovo nepostojeći.
+
+⚠️ Obavezan njemački jezik, kandidat ga ne govori; Nema opisa posla ni zadataka; Nema podataka o plaći ni uvjetima rada; Zahtijeva znanje iz farmaceutske industrije; Oglas je nejasan i premalo informacija za procjenu
+
+## 18 · [Specijalist korisničke podrške na njemačkom jeziku (m/ž)](https://www.posao.hr/oglasi/specijalist-korisnicke-podrske-na-njemackom-jeziku-m-z/1261849/)
+Transcom WorldWide d.o.o. · 🌍 Remote · Posao.hr  
+Lokacija: Rad od kuće  
+Oglas traži njemački jezik koji kandidat ne govori, a opis posla je gotovo prazan pa uloga nije jasna.
+
+⚠️ Obavezan njemački jezik, kandidat ga ne govori; Opis posla je gotovo prazan; Korisnička podrška u call centru vjerojatno uključuje telefonski rad; Nema podataka o plaći ni uvjetima rada
 

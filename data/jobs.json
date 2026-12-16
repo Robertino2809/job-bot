@@ -2487,5 +2487,57 @@
   "notified": false,
   "status": "novo",
   "history": []
+ },
+ "2aa44bb5c5eaa879": {
+  "title": "Customer Support Email Analyst",
+  "company": "micro1",
+  "url": "https://himalayas.app/companies/micro1/jobs/customer-support-email-analyst-4426806341?utm_source=api",
+  "source": "Himalayas",
+  "track": "online",
+  "tier": "remote_eligible",
+  "score": 38,
+  "found": "2026-12-16",
+  "notified": false,
+  "status": "novo",
+  "history": []
+ },
+ "35fff994ac10323e": {
+  "title": "Technical Support Engineer (Laravel/PHP)",
+  "company": "FansAPI",
+  "url": "https://weworkremotely.com/remote-jobs/fansapi-technical-support-engineer-laravel-php?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+  "source": "We Work Remotely",
+  "track": "online",
+  "tier": "remote_eligible",
+  "score": 30,
+  "found": "2026-12-16",
+  "notified": false,
+  "status": "novo",
+  "history": []
+ },
+ "2431c5f48e7af6ca": {
+  "title": "Agent/ica korisničke podrške na njemačkom jeziku u farmaceutskoj industriji",
+  "company": "Transcom WorldWide d.o.o.",
+  "url": "https://www.posao.hr/oglasi/agent-ica-korisnicke-podrske-na-njemackom-jeziku-u-farmaceutskoj-industriji/1261847/",
+  "source": "Posao.hr",
+  "track": "online",
+  "tier": "remote_eligible",
+  "score": 20,
+  "found": "2026-12-16",
+  "notified": false,
+  "status": "novo",
+  "history": []
+ },
+ "d886f0a6c702e3cb": {
+  "title": "Specijalist korisničke podrške na njemačkom jeziku (m/ž)",
+  "company": "Transcom WorldWide d.o.o.",
+  "url": "https://www.posao.hr/oglasi/specijalist-korisnicke-podrske-na-njemackom-jeziku-m-z/1261849/",
+  "source": "Posao.hr",
+  "track": "online",
+  "tier": "remote_eligible",
+  "score": 18,
+  "found": "2026-12-16",
+  "notified": false,
+  "status": "novo",
+  "history": []
  }
 }
