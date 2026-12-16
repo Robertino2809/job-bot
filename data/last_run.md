@@ -1,33 +1,23 @@
-# Novi oglasi · 16.12.2026. 05:14 · 0 od 4 novih
+# Novi oglasi · 16.12.2026. 16:19 · 1 od 3 novih
+⚠️ AI ocjenjivanje NE RADI: API ključ nije ispravan (provjeri secret ANTHROPIC_API_KEY) (HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011Ci5i5d7amddjjVLsW2Y55"})
+
+# 💻 Developer
+
+## 30 · [Back end programer/ka](https://www.posao.hr/oglasi/back-end-programer-ka/1262032/)
+Financijska agencija · 🇭🇷 Ostatak HR · Posao.hr  
+Lokacija: Varaždin  
+Preklapanje stacka: slabo (bez LLM-a)
 
 # 🌐 Ostali online poslovi
 
-## 38 · [Customer Support Email Analyst](https://himalayas.app/companies/micro1/jobs/customer-support-email-analyst-4426806341?utm_source=api)
-micro1 · 🌍 Remote · Himalayas  
-Lokacija: Remote (Worldwide) – otvoreno za HR  
-Plaća: 10–20 USD/hourly  
-Oglas traži dokazano iskustvo u korisničkoj podršci i revizijama kvalitete takvog sadržaja, što kandidat nema, iako su AI evaluacija i tečan engleski blizu njegovih vještina.
+## 70 · [Video Editor](https://himalayas.app/companies/jobs-boredpanda/jobs/video-editor?utm_source=api)
+bored panda · 🌍 Remote · Himalayas  
+Lokacija: Remote (Albania, Angola, Argentina, Armenia, Azerbaijan, Bangladesh, Bosnia and Herzegovina, Brazil, Bulgaria, Croatia, Czechia, Estonia, Georgia, Greece, Hong Kong, Hungary, India, Indonesia, Ireland, Japan, Kenya, Latvia, Madagascar, Mauritius, Mexico, Moldova, Montenegro, Mozambique, Nigeria, North Macedonia, Pakistan, Philippines, Poland, Portugal, Romania, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Taiwan, Thailand, Turkey, Ukraine, Vietnam) – otvoreno za HR  
+Plaća: 1,500–1,500 EUR/monthly  
+Vještine: video, edit, content, english, support (bez LLM-a)
 
-⚠️ Traženo iskustvo u korisničkoj podršci koje kandidat nema; Traženo iskustvo u evaluaciji/reviziji kvalitete korisničke podrške koje kandidat nema; Plaćanje i raspon plaće nisu navedeni; Ugovorni (contractor) status bez detalja o uvjetima
-
-## 30 · [Technical Support Engineer (Laravel/PHP)](https://weworkremotely.com/remote-jobs/fansapi-technical-support-engineer-laravel-php?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs)
-FansAPI · 🌍 Remote · We Work Remotely  
-Lokacija: Remote (Anywhere in the World)  
-Oglas traži Laravel/PHP razvoj, što kandidat nema u vještinama, a tvrtka i model poslovanja (OnlyFans API) zahtijevaju dodatnu provjeru legitimnosti.
-
-⚠️ Obavezan Laravel/PHP, a kandidat ga nema u vještinama; Nejasna provjerljivost tvrdnji o rastu i prodaji poslovanja; Poslovanje vezano uz OnlyFans podatke (sivo područje, moguća pitanja usklađenosti); Pokrivanje američkih vremenskih zona (rad u kasnim noćnim satima po HR vremenu)
-
-## 20 · [Agent/ica korisničke podrške na njemačkom jeziku u farmaceutskoj industriji](https://www.posao.hr/oglasi/agent-ica-korisnicke-podrske-na-njemackom-jeziku-u-farmaceutskoj-industriji/1261847/)
-Transcom WorldWide d.o.o. · 🌍 Remote · Posao.hr  
-Lokacija: Rad od kuće  
-Oglas zahtijeva njemački jezik, kojeg kandidat ne govori, a opis posla i uvjeti su gotovo nepostojeći.
-
-⚠️ Obavezan njemački jezik, kandidat ga ne govori; Nema opisa posla ni zadataka; Nema podataka o plaći ni uvjetima rada; Zahtijeva znanje iz farmaceutske industrije; Oglas je nejasan i premalo informacija za procjenu
-
-## 18 · [Specijalist korisničke podrške na njemačkom jeziku (m/ž)](https://www.posao.hr/oglasi/specijalist-korisnicke-podrske-na-njemackom-jeziku-m-z/1261849/)
-Transcom WorldWide d.o.o. · 🌍 Remote · Posao.hr  
-Lokacija: Rad od kuće  
-Oglas traži njemački jezik koji kandidat ne govori, a opis posla je gotovo prazan pa uloga nije jasna.
-
-⚠️ Obavezan njemački jezik, kandidat ga ne govori; Opis posla je gotovo prazan; Korisnička podrška u call centru vjerojatno uključuje telefonski rad; Nema podataka o plaći ni uvjetima rada
+## 63 · [Customer Support Specialist](https://himalayas.app/companies/veta-virtual/jobs/customer-support-specialist?utm_source=api)
+Veta Virtual · 🌍 Remote · Himalayas  
+Lokacija: Remote (Albania, Andorra, Anguilla, Antigua and Barbuda, Argentina, Aruba, Austria, Bahamas, Barbados, Belarus, Belgium, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Brazil, Bulgaria, Cayman Islands, Chile, Colombia, Costa Rica, Croatia, Cuba, Cyprus, Czechia, Denmark, Dominica, Dominican Republic, Ecuador, El Salvador, Estonia, Falkland Islands (Malvinas), Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Grenada, Guatemala, Guernsey, Guyana, Haiti, Holy See (Vatican City State), Honduras, Hungary, Iceland, Ireland, Isle of Man, Italy, Jamaica, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Mexico, Moldova, Monaco, Montenegro, Montserrat, Netherlands, Nicaragua, North Macedonia, Norway, Panama, Paraguay, Peru, Poland, Portugal, Puerto Rico, Romania, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, San Marino, Serbia, Slovakia, Slovenia, South Georgia and the South Sandwich Islands, Spain, Suriname, Svalbard and Jan Mayen, Sweden, Switzerland, Trinidad and Tobago, Turks and Caicos Islands, Ukraine, United Kingdom, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S., Åland Islands) – otvoreno za HR  
+Vještine: video, english, support, virtual assistant (bez LLM-a)
 

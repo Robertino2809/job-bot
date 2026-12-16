@@ -2539,5 +2539,46 @@
   "notified": false,
   "status": "novo",
   "history": []
+ },
+ "ad6b99c46b752966": {
+  "title": "Back end programer/ka",
+  "company": "Financijska agencija",
+  "url": "https://www.posao.hr/oglasi/back-end-programer-ka/1262032/",
+  "source": "Posao.hr",
+  "track": "dev",
+  "tier": "other_croatia",
+  "score": 30,
+  "found": "2026-12-16",
+  "notified": false,
+  "status": "novo",
+  "history": []
+ },
+ "f56b246d4fac3a2e": {
+  "title": "Video Editor",
+  "company": "bored panda",
+  "url": "https://himalayas.app/companies/jobs-boredpanda/jobs/video-editor?utm_source=api",
+  "source": "Himalayas",
+  "track": "online",
+  "tier": "remote_eligible",
+  "score": 70,
+  "found": "2026-12-16",
+  "notified": true,
+  "status": "novo",
+  "history": [],
+  "msg_id": 203,
+  "msg_text": "<b>70</b> · <a href=\"https://himalayas.app/companies/jobs-boredpanda/jobs/video-editor?utm_source=api\">Video Editor</a>\nbored panda · 🌍 Remote · Himalayas\n<i>Remote (Albania, Angola, Argentina, Armenia, Azerbaijan, Bangladesh, Bosnia and Herzegovin</i>\n💰 1,500–1,500 EUR/monthly\n→ Vještine: video, edit, content, english, support (bez LLM-a)"
+ },
+ "8532ad43093109a1": {
+  "title": "Customer Support Specialist",
+  "company": "Veta Virtual",
+  "url": "https://himalayas.app/companies/veta-virtual/jobs/customer-support-specialist?utm_source=api",
+  "source": "Himalayas",
+  "track": "online",
+  "tier": "remote_eligible",
+  "score": 63,
+  "found": "2026-12-16",
+  "notified": false,
+  "status": "novo",
+  "history": []
  }
 }
