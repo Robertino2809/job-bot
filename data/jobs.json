@@ -2593,5 +2593,44 @@
   "notified": false,
   "status": "novo",
   "history": []
+ },
+ "45d12d53a95fd068": {
+  "title": "Customer Support & Sales Agent | E-commerce | Remote",
+  "company": "Foxelli Group ",
+  "url": "https://himalayas.app/companies/foxelli-group/jobs/customer-support-sales-agent-e-commerce-remote-2668814381?utm_source=api",
+  "source": "Himalayas",
+  "track": "online",
+  "tier": "remote_eligible",
+  "score": 56,
+  "found": "2026-12-17",
+  "notified": false,
+  "status": "novo",
+  "history": []
+ },
+ "56e260bff9816beb": {
+  "title": "Customer Support (SaaS only)",
+  "company": "Keepgo",
+  "url": "https://himalayas.app/companies/keepgo/jobs/technical-customer-support-saas-only?utm_source=api",
+  "source": "Himalayas",
+  "track": "online",
+  "tier": "remote_eligible",
+  "score": 56,
+  "found": "2026-12-17",
+  "notified": false,
+  "status": "novo",
+  "history": []
+ },
+ "0fb7da61261138f2": {
+  "title": "Slovene Voice Actor - Freelance AI Trainer Project",
+  "company": "Invisible Technologies",
+  "url": "https://himalayas.app/companies/inv/jobs/slovene-voice-actor-freelance-ai-trainer-project?utm_source=api",
+  "source": "Himalayas",
+  "track": "online",
+  "tier": "remote_eligible",
+  "score": 42,
+  "found": "2026-12-17",
+  "notified": false,
+  "status": "novo",
+  "history": []
  }
 }
